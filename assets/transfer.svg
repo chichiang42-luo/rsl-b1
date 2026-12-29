@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="286" viewBox="0 0 1000 286" role="img" aria-labelledby="title desc">
+  <title id="title">Transfer one change in radius to a new disk</title>
+  <desc id="desc">A radius grows from six to nine pixels. Starting from twelve pixels, the same increase gives fifteen. The same ratio gives eighteen.</desc>
+  <rect width="1000" height="286" fill="#102436" rx="16"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g fill="#a9c4d6" font-size="15" font-weight="bold" letter-spacing="2">
+      <text x="36" y="42">OBSERVE</text>
+      <text x="362" y="42">NEW START</text>
+      <text x="616" y="42">SAME CHANGE?</text>
+    </g>
+    <path d="M319 26v232 M564 26v232" stroke="#395265" fill="none"/>
+    <g stroke="#adc5d5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M139 141h58m-9 -8 9 8-9 8"/>
+      <path d="M494 141h40m-9 -8 9 8-9 8"/>
+    </g>
+    <g fill="#dceaf2">
+      <circle cx="82" cy="141" r="19.2"/>
+      <circle cx="250" cy="141" r="28.8"/>
+      <circle cx="440" cy="141" r="38.4"/>
+    </g>
+    <circle cx="685" cy="141" r="48" fill="#54d2bd"/>
+    <circle cx="884" cy="141" r="57.6" fill="#ffc87e"/>
+    <g fill="none" stroke="#112b3d" stroke-width="2" stroke-dasharray="5 5" opacity=".68">
+      <circle cx="685" cy="141" r="38.4"/>
+      <circle cx="884" cy="141" r="38.4"/>
+    </g>
+    <g font-size="19" text-anchor="middle" fill="#f4fbff">
+      <text x="82" y="237">A · 6 px</text>
+      <text x="250" y="237">B · 9 px</text>
+      <text x="440" y="237">C · 12 px</text>
+      <text x="685" y="237">D · 15 px</text>
+      <text x="884" y="237">D · 18 px</text>
+      <text x="685" y="77" fill="#74e1cd" font-weight="bold">Add 3</text>
+      <text x="884" y="77" fill="#ffcf90" font-weight="bold">Multiply by 1.5</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+{
+  "original": {
+    "H1": "PASS",
+    "H2": "PASS",
+    "H3": "PARTIAL",
+    "H4": "PARTIAL",
+    "H5": "PARTIAL",
+    "H6": "FAIL",
+    "H7": "FAIL",
+    "H8": "PARTIAL",
+    "H9": "PARTIAL"
+  },
+  "after_H2_audit": {
+    "H1": "PASS",
+    "H2": "PARTIAL",
+    "H3": "PARTIAL",
+    "H4": "PARTIAL",
+    "H5": "PARTIAL",
+    "H6": "FAIL",
+    "H7": "FAIL",
+    "H8": "PARTIAL",
+    "H9": "PARTIAL"
+  },
+  "original_gate": "HOLD_STAGE_B1_FURTHER_WORK",
+  "gate_after_H2_audit": "HOLD_STAGE_B1_FURTHER_WORK",
+  "matched_historical_contrasts": 105,
+  "additional_audit_contrasts": 123,
+  "orig_coords": 8,
+  "coords_both_adjusted": 6,
+  "coords_mean_adjusted": 7,
+  "coords_mul_adjusted": 7,
+  "registered_file_diffs": [
+    "B19/exp_adaptive_readout.py",
+    "B19/exp_native_stability.py",
+    "B19/exp_coevolution.py"
+  ],
+  "independent_retraining": false
+}

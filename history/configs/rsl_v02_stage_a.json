@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "k": [1,2,3,4,8],
+  "beta": [0,0.00001,0.0001,0.001,0.01],
+  "initial_beta": [0,0.001],
+  "initial_family": "F2",
+  "epochs": 200,
+  "batch_size": 256,
+  "lr": 0.001,
+  "optimizer": "AdamW",
+  "weight_decay": 0,
+  "seeds": [42,43,44],
+  "initial_seed": 42,
+  "budgets": [0.001,0.01,0.05],
+  "distance_budget_multiplier": 4,
+  "basis_scale": 1,
+  "pruning_val_tolerance": {"absolute":0.00001,"relative":0.01},
+  "synthetic_gate": {"clean_residual":0.01,"noise_min_residual":0.05,"expected_selected_k":[1,1,2,1]},
+  "device": "cpu"
+}

@@ -1,0 +1,93 @@
+{
+  "verdict": "PARTIAL",
+  "stage_b2": false,
+  "training": 80,
+  "steps": 6400,
+  "history_exact": 16,
+  "new": 1905,
+  "stress": 1024,
+  "rows": 651,
+  "detail": 7527,
+  "gates": [
+    {
+      "gate": "G0",
+      "passed": 1,
+      "total": 1,
+      "status": "PASS"
+    },
+    {
+      "gate": "G1",
+      "passed": 2,
+      "total": 4,
+      "status": "PARTIAL"
+    },
+    {
+      "gate": "G2",
+      "passed": 6,
+      "total": 6,
+      "status": "PASS"
+    },
+    {
+      "gate": "G3",
+      "passed": 6,
+      "total": 6,
+      "status": "PASS"
+    },
+    {
+      "gate": "G4_raw",
+      "passed": 0,
+      "total": 6,
+      "status": "FAIL"
+    },
+    {
+      "gate": "G4_native",
+      "passed": 6,
+      "total": 6,
+      "status": "PASS"
+    },
+    {
+      "gate": "G5",
+      "passed": 6,
+      "total": 6,
+      "status": "PASS"
+    },
+    {
+      "gate": "G6",
+      "passed": 2,
+      "total": 6,
+      "status": "PARTIAL"
+    },
+    {
+      "gate": "G7",
+      "passed": 2,
+      "total": 6,
+      "status": "PARTIAL"
+    },
+    {
+      "gate": "W",
+      "passed": 5,
+      "total": 6,
+      "status": "PARTIAL"
+    },
+    {
+      "gate": "fixed_equivalent",
+      "passed": 0,
+      "total": 6,
+      "status": "FAIL"
+    },
+    {
+      "gate": "G8",
+      "status": "PARTIAL"
+    }
+  ],
+  "primary": {
+    "cnn": {
+      "mean": 0.18106475732345276,
+      "std": 0.03602858325402931
+    },
+    "vit": {
+      "mean": 0.2124110305523689,
+      "std": 0.028161734676156937
+    }
+  }
+}

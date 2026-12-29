@@ -1,0 +1,74 @@
+{
+  "version": "RSL-v0.2-Stage-B1.9-Formal-v1.0",
+  "sealed_at_utc": "2026-12-25T06:26:33.294750+00:00",
+  "sealed_epoch": 1798179993.2947507,
+  "formal_weights_present_at_seal": 0,
+  "locked_hyperparams": {
+    "pilot_seeds": [
+      42,
+      43
+    ],
+    "formal_fresh_seeds5": [
+      201,
+      202,
+      203,
+      204,
+      205
+    ],
+    "formal_fresh_seeds3": [
+      201,
+      202,
+      203
+    ],
+    "b17_frozen_seeds5": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "b18_frozen_seeds5": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "main_steps": 320,
+    "cnn_cm_steps": 440,
+    "vit_cm_steps": 360,
+    "op2_spline_knots": 8,
+    "op2_steps": 600,
+    "op3_steps": 450,
+    "stab_unclamped_anchor_w": 0.2,
+    "stab_barrier_bound": 1.8,
+    "stab_barrier_w": 2.0,
+    "stab_var_floor": 0.25,
+    "stab_f_warmup_steps": 40,
+    "dir_d_rounds": 2,
+    "dir_d_total_steps": 440,
+    "dir_e_steps": 360,
+    "dir_f_coevo_steps": 300,
+    "dir_f_indep_cm_steps": 500,
+    "dir_g_rounds": 5,
+    "dir_g_steps_per_round": 80
+  },
+  "protocol_sha256": "1632a252f258cf72a6b6df7fe1264d1e060d1cf7977ef93d545c8b863ff98555",
+  "files_sha256": {
+    "B19/protocol.md": "1632a252f258cf72a6b6df7fe1264d1e060d1cf7977ef93d545c8b863ff98555",
+    "B19/math.md": "ccf6b8b2a7cfdce679a1d5a3ff713f93839f1d831b51dab5575088257570b291",
+    "B19/common.py": "3e8ff8730e987fb908cde2034214722c736e0ba60a2854e6aed8e18421142df5",
+    "B19/data_b19.py": "4187b9abd915facfce3bd15d21e891321cd9bd8aa2cfc90fcaddb051c9df2b08",
+    "B19/pilot_b19.py": "bf1b46d4db28833e73ff500c424a64f6fa5ad285d690c9aa6b7352e57c86a7f3",
+    "B19/exp_op_compat.py": "13d7f1c47d66f7e97f27e34fd940b5576461d911f3011ec20a3535d0a537f18e",
+    "B19/exp_adaptive_readout.py": "a7d9ff3ff2e320150159d3898891652c9c3c3a796eb221ea719449d606f441bd",
+    "B19/exp_native_stability.py": "e8220016009513b83b5eee0997c14b9334494c3ef4b18f0d4c73a7c0b2375f5c",
+    "B19/exp_structure_competition.py": "550eeaa05e04af98735d67f103698b058d506d71d22ac5f51dbf7ee342897c1d",
+    "B19/exp_multidim.py": "958b76f15e3ede607ff8136cd18c8a5b456fc4d6e7539a905e0c822fa5b357a0",
+    "B19/exp_coevolution.py": "2515e8ff340a9c450dcf20fa18bd6e590182be5d70bce6b8bb5789d5f4f9ab6a",
+    "B19/exp_recursive.py": "9c567467104ed3db4059f003bcd8ca1bd4ef8bfcb8898bb8e21da672855d7524",
+    "B19/results/pilot_collapse_trace.csv": "45f4a3814a867274e8ad8b8e9ee21003d4143366b530b8bbfedb6c75a3e9f7d3",
+    "B19/results/pilot_op_compat.csv": "484143db1d3f1617d5c7522549985e5749ff8fb5450d3f39a6c0298a66aa9e02",
+    "B19/results/pilot_compute_calibration.json": "27845b220150de62463098b0a4ab60421f445ee761343ee3ad8546ee39ac82bd"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-17T10:09:39.441216+08:00",
+  "sha256": {
+    "outputs/rsl_v02/stage_b1_2/audit/environment.json": "969cc66b5c710eb5dccc3b56d0503e84ea2f8941c56fd7ae4dfa81886296177c",
+    "outputs/rsl_v02/stage_b1_2/audit/start.md": "c8cda7142a07cb17ea32298c521e9e7a7648eacfaaeb68e3635c5ac0a4905840",
+    "outputs/rsl_v02/stage_b1_2/mathematical_controls/oracles.csv": "b2bf17791e77f43adffc1f7da851f980e38598a0560922838bff00a8045d110c",
+    "outputs/rsl_v02/stage_b1_2/mathematical_controls/oracles.json": "93489d841295129d487770d3e847a3a18087e90fb493da31fd7108851ca173e8",
+    "scripts/stage_b1_2/base.py": "0e088f6c20b22f8b3800cc026e195141df46fbae9a45a0fcb0995e9c4c3996e0",
+    "scripts/stage_b1_2/diagnose.py": "39855f025b50170b22c1ad738640d76be17d3076271df96ce25f8d10cb0ba437"
+  }
+}

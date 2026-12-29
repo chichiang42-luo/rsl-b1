@@ -1,0 +1,12 @@
+{
+  "reconstruction_max": 5.960464477539063e-08,
+  "direct_fft_max": 2.1511053438505456e-07,
+  "conjugacy_max": 1.4210854715202004e-14,
+  "paired_p_max": 3.3306690738754696e-16,
+  "contrasts": 53,
+  "primary_paired_diff_max": 1.0408340855860843e-17,
+  "primary_tests": 15,
+  "checkpoint_count": 50,
+  "original_run_exceptions": 0,
+  "historical_weight_retraining": false
+}

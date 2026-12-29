@@ -1,0 +1,34 @@
+{
+  "stage": "RSL v0.2 Stage B1.6",
+  "result": "PARTIAL",
+  "recommend_stage_B2": false,
+  "any_collapse": false,
+  "arch_summary": {
+    "cnn": {
+      "H3": false,
+      "H4a": false,
+      "H4b": false,
+      "H5": false,
+      "H6": false
+    },
+    "vit": {
+      "H3": false,
+      "H4a": false,
+      "H4b": false,
+      "H5": false,
+      "H6": false
+    }
+  },
+  "hypotheses": {
+    "H1": true,
+    "H2": true,
+    "H3a": true,
+    "H3b": false,
+    "H3c": false,
+    "H3": false,
+    "H4a": false,
+    "H4b": false,
+    "H5": false,
+    "H6": false
+  }
+}

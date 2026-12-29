@@ -1,0 +1,59 @@
+{
+  "jobs": [
+    [
+      "id",
+      "cnn",
+      42,
+      "True"
+    ],
+    [
+      "id",
+      "cnn",
+      42,
+      "Correlation"
+    ],
+    [
+      "id",
+      "cnn",
+      42,
+      "Multiscale"
+    ],
+    [
+      "id",
+      "cnn",
+      42,
+      "Scale"
+    ],
+    [
+      "id",
+      "vit",
+      42,
+      "True"
+    ],
+    [
+      "id",
+      "vit",
+      42,
+      "Correlation"
+    ],
+    [
+      "id",
+      "vit",
+      42,
+      "Multiscale"
+    ],
+    [
+      "id",
+      "vit",
+      42,
+      "Scale"
+    ]
+  ],
+  "budgets": [
+    400,
+    1600,
+    6400
+  ],
+  "rule": "Earliest budget with all eight validation MSE within +0.02 of final. Reuse exact prefixes. Last step only. Shared tanh16, k=1, True joint lambda=1, Correlation and Multiscale prediction only, Scale uses 8 softplus(1+u). Adam .005 B256; no test.",
+  "code": "331afc5e5fd5f48c1f2141ad8f42cb021b18756bcb220a77ea9fe862d47fd6d9"
+}

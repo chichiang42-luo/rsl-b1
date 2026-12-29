@@ -1,0 +1,13 @@
+﻿gate,passed,total,status
+G0,1,1,PASS
+G1,2,4,PARTIAL
+G2,6,6,PASS
+G3,6,6,PASS
+G4_raw,0,6,FAIL
+G4_native,6,6,PASS
+G5,6,6,PASS
+G6,2,6,PARTIAL
+G7,2,6,PARTIAL
+W,5,6,PARTIAL
+fixed_equivalent,0,6,FAIL
+G8,,,PARTIAL

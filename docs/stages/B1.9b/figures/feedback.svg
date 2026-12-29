@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 251" width="840" height="251" font-family="Microsoft YaHei, sans-serif"><title>双向反馈的独立评价</title><rect width="840" height="251" fill="#f5f9fa"/>
+<text x="18" y="25" font-size="15" fill="#143c56" font-weight="700" text-anchor="start">抽离的规律  /  MSE</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M110.00 176.00 L257.00 176.00"/>
+<text x="101" y="180.0" font-size="13" fill="#476377" font-weight="400" text-anchor="end">0.00041</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M110.00 56.00 L257.00 56.00"/>
+<text x="101" y="60.0" font-size="13" fill="#476377" font-weight="400" text-anchor="end">0.00097</text>
+<path stroke="#b85225" stroke-width="1.8" fill="none" d="M123.00 166.69 L241.00 56.00"/>
+<circle cx="123.00" cy="166.69" r="3" fill="#b85225"/>
+<circle cx="241.00" cy="56.00" r="3" fill="#b85225"/>
+<path stroke="#b85225" stroke-width="1.8" fill="none" d="M123.00 176.00 L241.00 89.49"/>
+<circle cx="123.00" cy="176.00" r="3" fill="#b85225"/>
+<circle cx="241.00" cy="89.49" r="3" fill="#b85225"/>
+<path stroke="#b85225" stroke-width="1.8" fill="none" d="M123.00 170.26 L241.00 93.61"/>
+<circle cx="123.00" cy="170.26" r="3" fill="#b85225"/>
+<circle cx="241.00" cy="93.61" r="3" fill="#b85225"/>
+<path stroke="#b85225" stroke-width="1.8" fill="none" d="M123.00 105.91 L241.00 74.25"/>
+<circle cx="123.00" cy="105.91" r="3" fill="#b85225"/>
+<circle cx="241.00" cy="74.25" r="3" fill="#b85225"/>
+<path stroke="#b85225" stroke-width="1.8" fill="none" d="M123.00 104.69 L241.00 81.00"/>
+<circle cx="123.00" cy="104.69" r="3" fill="#b85225"/>
+<circle cx="241.00" cy="81.00" r="3" fill="#b85225"/>
+<text x="123" y="203" font-size="14" fill="#143c56" font-weight="700" text-anchor="middle">C0</text>
+<text x="241" y="203" font-size="14" fill="#143c56" font-weight="700" text-anchor="middle">C3</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M277.00 8.00 L277.00 207.00"/>
+<text x="294" y="25" font-size="15" fill="#143c56" font-weight="700" text-anchor="start">去头的编码器  /  px²</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M386.00 176.00 L533.00 176.00"/>
+<text x="377" y="180.0" font-size="13" fill="#476377" font-weight="400" text-anchor="end">4.67628</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M386.00 56.00 L533.00 56.00"/>
+<text x="377" y="60.0" font-size="13" fill="#476377" font-weight="400" text-anchor="end">5.90137</text>
+<path stroke="#b85225" stroke-width="1.8" fill="none" d="M399.00 156.93 L517.00 146.51"/>
+<circle cx="399.00" cy="156.93" r="3" fill="#b85225"/>
+<circle cx="517.00" cy="146.51" r="3" fill="#b85225"/>
+<path stroke="#b85225" stroke-width="1.8" fill="none" d="M399.00 134.23 L517.00 106.58"/>
+<circle cx="399.00" cy="134.23" r="3" fill="#b85225"/>
+<circle cx="517.00" cy="106.58" r="3" fill="#b85225"/>
+<path stroke="#006d6d" stroke-width="1.8" fill="none" d="M399.00 114.67 L517.00 117.67"/>
+<circle cx="399.00" cy="114.67" r="3" fill="#006d6d"/>
+<circle cx="517.00" cy="117.67" r="3" fill="#006d6d"/>
+<path stroke="#b85225" stroke-width="1.8" fill="none" d="M399.00 83.26 L517.00 56.00"/>
+<circle cx="399.00" cy="83.26" r="3" fill="#b85225"/>
+<circle cx="517.00" cy="56.00" r="3" fill="#b85225"/>
+<path stroke="#006d6d" stroke-width="1.8" fill="none" d="M399.00 154.94 L517.00 176.00"/>
+<circle cx="399.00" cy="154.94" r="3" fill="#006d6d"/>
+<circle cx="517.00" cy="176.00" r="3" fill="#006d6d"/>
+<text x="399" y="203" font-size="14" fill="#143c56" font-weight="700" text-anchor="middle">C4</text>
+<text x="517" y="203" font-size="14" fill="#143c56" font-weight="700" text-anchor="middle">C3</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M553.00 8.00 L553.00 207.00"/>
+<text x="570" y="25" font-size="15" fill="#143c56" font-weight="700" text-anchor="start">整体系统  /  MSE</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M662.00 176.00 L809.00 176.00"/>
+<text x="653" y="180.0" font-size="13" fill="#476377" font-weight="400" text-anchor="end">0.00474</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M662.00 56.00 L809.00 56.00"/>
+<text x="653" y="60.0" font-size="13" fill="#476377" font-weight="400" text-anchor="end">0.00693</text>
+<path stroke="#006d6d" stroke-width="1.8" fill="none" d="M675.00 88.04 L793.00 100.79"/>
+<circle cx="675.00" cy="88.04" r="3" fill="#006d6d"/>
+<circle cx="793.00" cy="100.79" r="3" fill="#006d6d"/>
+<path stroke="#b85225" stroke-width="1.8" fill="none" d="M675.00 97.87 L793.00 94.04"/>
+<circle cx="675.00" cy="97.87" r="3" fill="#b85225"/>
+<circle cx="793.00" cy="94.04" r="3" fill="#b85225"/>
+<path stroke="#006d6d" stroke-width="1.8" fill="none" d="M675.00 56.00 L793.00 60.31"/>
+<circle cx="675.00" cy="56.00" r="3" fill="#006d6d"/>
+<circle cx="793.00" cy="60.31" r="3" fill="#006d6d"/>
+<path stroke="#006d6d" stroke-width="1.8" fill="none" d="M675.00 68.80 L793.00 105.38"/>
+<circle cx="675.00" cy="68.80" r="3" fill="#006d6d"/>
+<circle cx="793.00" cy="105.38" r="3" fill="#006d6d"/>
+<path stroke="#006d6d" stroke-width="1.8" fill="none" d="M675.00 79.01 L793.00 176.00"/>
+<circle cx="675.00" cy="79.01" r="3" fill="#006d6d"/>
+<circle cx="793.00" cy="176.00" r="3" fill="#006d6d"/>
+<text x="675" y="203" font-size="14" fill="#143c56" font-weight="700" text-anchor="middle">C0</text>
+<text x="793" y="203" font-size="14" fill="#143c56" font-weight="700" text-anchor="middle">C3</text>
+<text x="20" y="235" font-size="14" fill="#476377" font-weight="400" text-anchor="start">每条线连接同一种子。绿色为误差下降，橙色为上升或持平。各窗纵轴范围独立。</text>
+</svg>

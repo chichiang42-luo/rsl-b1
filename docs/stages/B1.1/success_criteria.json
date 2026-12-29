@@ -1,0 +1,11 @@
+{
+  "G0": "pilot oracle assertions, hashes, no duplicate or cross-split new pixels, scale sensitivity, separate point and bias, valid trials.",
+  "G1": "primary and AE validation reconstruction <= .20 and <= min(last 3 logged values)+.02; ID42 default vs rescaled validation reconstruction gap <=.02 for S1,Geo,AE. Failure flags optimization uncertainty independently.",
+  "information": "nonlinear u and q R2 >=.80, both raw train u and test q variances >1e-6. For S1 use raw u before scale control. Three q replacements each increase transfer RMSE >=10%.",
+  "G2": "fresh additive S1 information, >=10% lower transfer RMSE than AE,WA,Shuffle and lower normalized mismatch than AE and Shuffle.",
+  "G3": "fresh additive U candidate information, >=10% lower transfer RMSE and normalized mismatch vs best generic per metric, MRR at least best. Repeat against subset baselines in Uniform,Nonuniform,Clustered.",
+  "G4": "fresh shift and gap additive repeat information + 10% transfer and normalized advantage vs applicable best, MRR at least best. On mixed fresh gap-encoder unseen start-only and end-only require normalized error <=.25, transfer <=1.5x ID +.05. Also report deep and 2-3 separately.",
+  "floor": "If best transfer <=.02 px allow transfer <=.02, normalized mismatch <=.005 and MRR >=.99 in lieu of relative comparisons.",
+  "G5": "all paired seeds 42/43/44 on both architectures pass same protocol; descriptive only.",
+  "G6": "PASS all gates. PARTIAL if G0 and reproducible G2 or G3 but incomplete robustness. FAIL if neither G2 nor G3 replicates with G1 valid. INCONCLUSIVE if invalid G0/incomplete or neither replicates with G1 unresolved. Multivariable only on PASS. No B2."
+}

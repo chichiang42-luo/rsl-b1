@@ -1,0 +1,9 @@
+# Keep the original run artifacts byte-identical on every platform.
+/registered.json -text
+/data/*.json -text
+/data/*.npy binary
+/data/*.npz binary
+/reference/*.csv -text
+/minimal_core/*.py -text
+/minimal_core/config.json -text
+/minimal_core/*.npy binary

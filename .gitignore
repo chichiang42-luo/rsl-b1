@@ -1,0 +1,32 @@
+# Local Python environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
+*.log
+
+# Keep generated results and all model checkpoints out of Git.
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+*.h5
+*.pkl
+*.joblib
+*.zip
+weights/
+checkpoints/
+/runs/
+/outputs/
+/data/
+/dist/

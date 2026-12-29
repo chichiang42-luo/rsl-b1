@@ -1,0 +1,104 @@
+{
+  "verdict": "PARTIAL",
+  "stage_b2": false,
+  "configs": 118,
+  "images": 2364,
+  "rows": 1886,
+  "detail": 19288,
+  "structure": 3036,
+  "protocols": {
+    "AE-CDF": {
+      "gates": {
+        "G2": {
+          "passed": 0,
+          "total": 6
+        },
+        "G4": {
+          "passed": 0,
+          "total": 14
+        },
+        "G5": {
+          "passed": 0,
+          "total": 6
+        },
+        "G6": {
+          "passed": 0,
+          "total": 6
+        }
+      },
+      "passed": false
+    },
+    "S1": {
+      "gates": {
+        "G7": {
+          "passed": 9,
+          "total": 18
+        }
+      },
+      "passed": false
+    },
+    "Scale": {
+      "gates": {
+        "G1": {
+          "passed": 6,
+          "total": 6
+        },
+        "G2": {
+          "passed": 0,
+          "total": 6
+        },
+        "G4": {
+          "passed": 0,
+          "total": 14
+        },
+        "G5": {
+          "passed": 0,
+          "total": 6
+        },
+        "G6": {
+          "passed": 0,
+          "total": 6
+        }
+      },
+      "passed": false
+    },
+    "Sqrt": {
+      "gates": {
+        "G7": {
+          "passed": 18,
+          "total": 18
+        }
+      },
+      "passed": true
+    },
+    "True": {
+      "gates": {
+        "G1": {
+          "passed": 6,
+          "total": 6
+        },
+        "G2": {
+          "passed": 0,
+          "total": 6
+        },
+        "G3": {
+          "passed": 4,
+          "total": 6
+        },
+        "G4": {
+          "passed": 0,
+          "total": 14
+        },
+        "G5": {
+          "passed": 0,
+          "total": 6
+        },
+        "G6": {
+          "passed": 0,
+          "total": 6
+        }
+      },
+      "passed": false
+    }
+  }
+}

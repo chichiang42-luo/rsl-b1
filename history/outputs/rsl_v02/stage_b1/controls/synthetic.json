@@ -1,0 +1,20 @@
+{
+  "constant": {
+    "closure": 0.0,
+    "q_var": 0.0,
+    "delta_linear_association": null,
+    "accepted": false
+  },
+  "random": {
+    "closure": 2.0170790253127438e-32,
+    "q_var": 1.9987400260521766,
+    "delta_linear_association": 0.0005563193835371464,
+    "accepted": false
+  },
+  "signal": {
+    "closure": 2.0535004688102246e-32,
+    "q_var": 1.9781670528101718,
+    "delta_linear_association": 1.0,
+    "accepted": true
+  }
+}

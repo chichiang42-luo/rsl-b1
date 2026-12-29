@@ -1,0 +1,7 @@
+arch,seed,H1,H2,H3a,H3b,H5,H6,H7,H8,G3_P3,G5_P3,G5_EI
+cnn,42,True,True,True,True,True,False,False,False,False,False,True
+cnn,43,True,True,True,False,True,False,False,False,False,False,True
+cnn,44,True,True,True,False,True,False,False,False,False,False,True
+vit,42,True,True,True,True,True,False,False,False,False,False,True
+vit,43,True,True,True,False,True,False,False,False,False,False,True
+vit,44,True,True,True,True,True,False,False,False,False,False,True

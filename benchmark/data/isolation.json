@@ -1,0 +1,78 @@
+{
+  "history_unique": 116995,
+  "splits": {
+    "train": {
+      "n": 4096,
+      "seed": 931900,
+      "rejected": 0,
+      "reused_historical": 3072,
+      "sha256": "e0c537143df533864e16663f2d1912cbc78484407c0c0feda2d77540f8fc64c0"
+    },
+    "dev": {
+      "n": 192,
+      "seed": 931901,
+      "rejected": 1,
+      "reused_historical": 0,
+      "sha256": "cdc3480408133f270d23414fb9c2894f8322476325e1fa8879f8338cf98d617f"
+    },
+    "support": {
+      "n": 256,
+      "seed": 931902,
+      "rejected": 4,
+      "reused_historical": 0,
+      "sha256": "582a6fc739855827c084088763f0f53cf29826a5f3840c90b1565ff88e2bddbf"
+    },
+    "double": {
+      "n": 384,
+      "seed": 931903,
+      "rejected": 37,
+      "reused_historical": 0,
+      "sha256": "607d867bcd24b49500aa0107d4ce1d36adb33b51d3d340bf23b0c4f64e1ec38b"
+    },
+    "independent": {
+      "n": 384,
+      "seed": 931904,
+      "rejected": 16,
+      "reused_historical": 0,
+      "sha256": "a9905e15932b7891baa5de73b7b2ff211adfa0504b784b174b6ed89da8080a09"
+    },
+    "low": {
+      "n": 192,
+      "seed": 931905,
+      "rejected": 80,
+      "reused_historical": 0,
+      "sha256": "c12a807590e86a84ce55add32b30a17caeaea1ef924ffd974c8b2fdda0ef96c4"
+    },
+    "high": {
+      "n": 192,
+      "seed": 931906,
+      "rejected": 5,
+      "reused_historical": 0,
+      "sha256": "18f3fc27f94b3647d53f92c68db5f669feb2ecb14e9daa8cf8dd54827093df97"
+    },
+    "appearance": {
+      "n": 256,
+      "seed": 931907,
+      "rejected": 0,
+      "reused_historical": 0,
+      "sha256": "8bfead1390144432d41538a5b1178d5a0b885beaa445b38a0b9cc29253918edf"
+    },
+    "combo": {
+      "n": 384,
+      "seed": 931903,
+      "rejected": 0,
+      "reused_historical": 0,
+      "sha256": "42ffe3aac09e47beda826be72655d7431bc3806a13ac30be9463878838d55d8b"
+    },
+    "gap_right": {
+      "n": 384,
+      "seed": 160003,
+      "rejected": 0,
+      "reused_historical": 384,
+      "sha256": "d93f9d859d1553f3ef8818502a2af5d937c5dfeb20e6be56c9ddd40279560e2c"
+    }
+  },
+  "cross_split_duplicates": 0,
+  "unique_images": 6720,
+  "new_images": 3264
+}

@@ -1,0 +1,5 @@
+{
+  "primary": "ID Scale Softplus a, Track A u+ and Track B native positive mapping then a+. No inverse learned, analytic roundtrip only where one-to-one and in range. Nonratio free uses u+ only. No test refit. Diagnostic alternatives never promoted.",
+  "distribution": "Scale on all four subsets all six pairs, Free Preserve and its CDF CNN42 only. S1 and fixed baselines on full ID and independent gap, G on subsets. Mixed fresh and deep gap. Stress fixed first then frozen Scale ID42 both; no extra training since unchanged training image backgrounds.",
+  "selection": "Last 6400 only; report all. No B2."
+}

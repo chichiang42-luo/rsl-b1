@@ -1,0 +1,17 @@
+{
+  "time": "2026-12-17T10:21:02.599931+08:00",
+  "sha256": {
+    "outputs/rsl_v02/stage_b1_2/geometry_priors/background.npy": "775c900f58997afa0cbdfc5e1ef1311b28a841a0d39e8abaf4314367c6ef5b89",
+    "outputs/rsl_v02/stage_b1_2/geometry_priors/conditions.csv": "c96c5d8a4fce96abb6137eb64a5823847db802cd54f6d79a46202dcf74ec6085",
+    "outputs/rsl_v02/stage_b1_2/geometry_priors/disk.npy": "7096fabfd1e4e03930f6d1fc78210ebf1db8d56215035c5f118a1ea676c89e0e",
+    "outputs/rsl_v02/stage_b1_2/geometry_priors/ellipse.npy": "12fe85a39e83f23211bbfa803d39fb2b5324efb56a04990c6c0b97726ced3bc0",
+    "outputs/rsl_v02/stage_b1_2/geometry_priors/foreground.npy": "21cd4192799bae45762c9c09f12da602cedfce13284c6390ea1158e907785bcd",
+    "outputs/rsl_v02/stage_b1_2/geometry_priors/position.npy": "46a743b67a878be95303912666916a03b8e8084782b24a18101a9b3423060422",
+    "outputs/rsl_v02/stage_b1_2/geometry_priors/prediction.csv": "a0b9660f6082d406e876feeb48c75b19ba87f69123cbe335693ebf7f35d3623c",
+    "outputs/rsl_v02/stage_b1_2/geometry_priors/rectangle.npy": "ce8a1e021bcfa9186e7650a23f418204c9eda75b1af276c25f02104a8943267d",
+    "outputs/rsl_v02/stage_b1_2/geometry_priors/resolution.npy": "435b6138fb18a8e1b6f8f933c6d178812324ca6ec85a0ed598d7e6717178f019",
+    "outputs/rsl_v02/stage_b1_2/geometry_priors/ring.npy": "28480515451e87e50a17b9950bedb5b24dae64a76b5ea0ca4baa7d1ddd8046a0",
+    "outputs/rsl_v02/stage_b1_2/geometry_priors/scores.csv": "6ce7a6dec3ba01259c93a9ef7748b1cf05b2c4b73af9d9ef529efdac989ef042",
+    "scripts/stage_b1_2/stress.py": "516831d5c90958614adf7c1e47341dbcceb2c1c4fefbdd2313c262e10b0e9e49"
+  }
+}

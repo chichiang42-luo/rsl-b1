@@ -1,0 +1,16 @@
+{
+  "registered.json": "65c2ee154c195654f7ba755d52aa44e62973dd7bc4fe1174c076005f89b17b12",
+  "data/formal_index.json": "38456af24903af0100d7be8b1d750d050f7041c471f0bf90a054851fc8a94c6e",
+  "minimal_core/config.json": "af7299922e83e193c9ec56dd00c90788fc0a757774b7de64f739c7fc8614a9d0",
+  "minimal_core/core.py": "74c70301532b8f844414bc3a054d0a231fc8c4f718f120021c1c2f13cc6fc0ec",
+  "minimal_core/__init__.py": "3a5e12e977aa74b12a5576c97b055aba8fa335eac1ae5bdcee392751a30c7d15",
+  "minimal_core/demo.npy": "3511a7a42f8ac6ace099dc7ef321355763d0392a0ec9a86eee3c64fb16425a11",
+  "reference/encoder_internalization.csv": "96016491e8e90ee3b6759655f4f095655df996bbdd41d756eaf6c27988f5546c",
+  "reference/minimal_core.csv": "31ff778cb44da12e1d432961ba09869cff19f4497fadee05d62f770b20d23a3d",
+  "reference/operation_compatibility.csv": "43da5a95091061d4729118befa3da46fc92ed27181c9b259879ec093b353f2a2",
+  "reference/paired_stats.csv": "dcd6b91df3ca6810b415d12f58fbe5366a7a0f935101ffd7402dbc1d0a9399f6",
+  "reference/training_runs.csv": "20b1797677f780088176b62638162c192c0b6f5d8f600c96195b770ba73347f6",
+  "reference/truth_feasibility.csv": "2fb5462fc575330895b49772a4f5fc47ea02863576a414b662c8029b4054f30c",
+  "minimal_core/train.py": "fabfe9248a97ea306106ae7e14c157404f16fe21b05567f1c80bcd28b67dc641",
+  "minimal_core/example.py": "b3af13e494fee4e175307a0110e03b0a176a6a31fad06f043c30d2c396c02525"
+}

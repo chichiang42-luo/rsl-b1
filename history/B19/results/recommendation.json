@@ -1,0 +1,21 @@
+{
+  "stage": "RSL v0.2 Stage B1.9",
+  "decision": "HOLD_STAGE_B1_FURTHER_WORK",
+  "rationale": "核心 P0 假设未达进入门槛（H1–H5 PASS=2/5，FAIL=[]，未 PASS 项=['H3', 'H4', 'H5']），按预注册纪律暂缓进入 Stage B2。",
+  "verdicts": {
+    "H1": "PASS",
+    "H2": "PASS",
+    "H3": "PARTIAL",
+    "H4": "PARTIAL",
+    "H5": "PARTIAL",
+    "H6": "FAIL",
+    "H7": "FAIL",
+    "H8": "PARTIAL",
+    "H9": "PARTIAL"
+  },
+  "pass_count": 2,
+  "partial_count": 5,
+  "fail_count": 2,
+  "not_tested_count": 0,
+  "total_paired_comparisons": 105
+}

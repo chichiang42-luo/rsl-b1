@@ -1,0 +1,17 @@
+claim,reported,recomputed,abs_diff,linear_ratio_rmse,status,note
+B1.6 Base Amortized a0 gap RMSE (6-model mean),4.9188,4.918802717261596,2.7172615961745805e-06,,VERIFIED,Recomputed directly from B1.5 P3 6 checkpoints
+B1.6 GN-log-5 self-correction gap RMSE (6-model mean),0.0305,0.03050907942491729,9.079424917290968e-06,0.21314232963952007,VERIFIED,Re-run solve_gn_log(steps=5) on all 6 models; pure linear-ratio RMSE also ~0.031 px
+B1.6 gap_left SC-Learned CNN pure-forward RMSE,0.1753,0.17527085695518507,2.914304481493879e-05,0.23814010285341025,VERIFIED,Pure forward (correction removed); linear-ratio check included
+B1.6 gap_right (strictly unseen) SC-Learned CNN pure-forward RMSE,2.3854,2.3854180515971812,1.8051597181045764e-05,2.4326513980623976,VERIFIED,"Strictly unseen [15,18]; check linear-ratio vs tanh decoder"
+B1.6 gap_left SC-HeadOnly CNN pure-forward RMSE,0.0711,0.07107965549793606,2.0344502063937564e-05,0.21337230715623914,VERIFIED,Pure forward (correction removed); linear-ratio check included
+B1.6 gap_left SC-Learned VIT pure-forward RMSE,0.4232,0.4231719314544893,2.8068545510739895e-05,0.22043248401464732,VERIFIED,Pure forward (correction removed); linear-ratio check included
+B1.6 gap_right (strictly unseen) SC-Learned VIT pure-forward RMSE,1.4114,1.4113915932079983,8.40679200164729e-06,1.4145248660241156,VERIFIED,"Strictly unseen [15,18]; check linear-ratio vs tanh decoder"
+B1.6 gap_left SC-HeadOnly VIT pure-forward RMSE,0.0688,0.06876130392215064,3.869607784935669e-05,0.2208381272209524,VERIFIED,Pure forward (correction removed); linear-ratio check included
+B1.6 Vis-SC-Learned CNN frozen-encoder linear probe on unseen gradient,0.6367,0.6367035350945393,3.5350945392087496e-06,1.6745857795943178,VERIFIED,Base encoder gradient probe=1.6746 px -> 0.6367 px
+B1.6 Vis-SC-Learned CNN unseen multiplicative foreground RMSE (failure check),7.8407,7.8406621920247295,3.780797527053181e-05,6.892310881286296,VERIFIED,Unseen contrast RMSE=6.8923 (reported 6.8923); multiplicative failure confirmed
+B1.6 Vis-SC-Learned VIT frozen-encoder linear probe on unseen gradient,1.8949,1.8948848347174,1.516528259992711e-05,13.02954366327767,VERIFIED,Base encoder gradient probe=13.0295 px -> 1.8949 px
+B1.6 Vis-SC-Learned VIT unseen multiplicative foreground RMSE (failure check),8.3971,8.39710288219919,2.882199190423762e-06,8.127556517243923,VERIFIED,Unseen contrast RMSE=8.1276 (reported 8.1276); multiplicative failure confirmed
+B1.6 BadInit-Ungated CNN r3 gap_left RMSE (echo-chamber drift),1.99,1.9899942259584027,5.77404159729511e-06,97.23047383626302,VERIFIED,train_var_a=97.2 (exploded); BadInit-Gated accept=0.000
+B1.6 BadInit-Ungated VIT r3 gap_left RMSE (echo-chamber drift),5.0614,5.061372256442803,2.774355719648014e-05,132.80025227864584,VERIFIED,train_var_a=132.8 (exploded); BadInit-Gated accept=0.000
+B1.6 2D Ellipse Ell-SC-Learned CNN OOD 2D RMSE (49-param F),0.5466,0.5466215391134627,2.1539113462698545e-05,0.3632427272645183,VERIFIED,"ar_rmse=0.0250; enc_ridge_ar: 0.2779->0.3632 (NOTE: ell_sc_elong & ell_test_ood share [0.45,0.90] band!)"
+B1.6 2D Ellipse Ell-SC-Learned VIT OOD 2D RMSE (49-param F),0.6511,0.6510977614768582,2.238523141850912e-06,0.13478316695718068,VERIFIED,"ar_rmse=0.0296; enc_ridge_ar: 0.2518->0.1348 (NOTE: ell_sc_elong & ell_test_ood share [0.45,0.90] band!)"

@@ -1,0 +1,37 @@
+{
+  "verdict": {
+    "H1": "FAIL",
+    "H2": "PARTIAL",
+    "H3": "PARTIAL"
+  },
+  "conditions": {
+    "H1": {
+      "NI_A0": true,
+      "NI_A4": true,
+      "NI_A5": true,
+      "gap_add": true,
+      "gap_mul": true,
+      "double_add": true,
+      "double_mul": true,
+      "stable": false,
+      "cost": true
+    },
+    "H2": {
+      "A1_A5_single": true,
+      "A1_A5_relation": true,
+      "A1_A6_single": false,
+      "A1_A6_relation": false,
+      "A2_A5_single": true,
+      "A2_A5_relation": true,
+      "A2_A6_single": false,
+      "A2_A6_relation": false
+    },
+    "H3": {
+      "A": true,
+      "B": false,
+      "C": false,
+      "D": false,
+      "E": false
+    }
+  }
+}

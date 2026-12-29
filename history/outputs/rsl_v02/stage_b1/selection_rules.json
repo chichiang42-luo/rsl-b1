@@ -1,0 +1,11 @@
+{
+  "test_used": false,
+  "selection": "all final checkpoints, no ranking for selection; Stage A frozen .01 seal",
+  "primary": [
+    "local",
+    "Wtransfer"
+  ],
+  "secondary": "others diagnostic; no substitution",
+  "order": "42 ID then OOD, expansion only if same primary passes G0-2 on ID and G1-3 OOD on both architectures; if blocked diagnose, still run locked 43/44 for scalar tests",
+  "baselines": "per source/seed best of D01 z, PCA1, pixel PC1, StageA, historical AE, diff, plus Wdiff for W; include raw pixels & analytic random for retrieval. Compare separately per endpoint."
+}

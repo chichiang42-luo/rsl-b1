@@ -1,0 +1,9 @@
+{
+  "registered_at": "2026-12-21T14:19:56.447365+08:00",
+  "protocol_sha": "977fbc7fcd510493ffc4b475b531640e659865efecf15bba5fcfa4af03ab47ec",
+  "files": {
+    "B15/protocol.md": "977fbc7fcd510493ffc4b475b531640e659865efecf15bba5fcfa4af03ab47ec",
+    "B15/audit.py": "bff39e40a15e8dc7a160a4707b1439989d82385001ded8a39bf0b3855ee15023",
+    "B15/common.py": "4d53696e01204292cde8dc6a93f0d72f18704cbbc3f5ae77e4052fe6897645af"
+  }
+}

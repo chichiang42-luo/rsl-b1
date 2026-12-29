@@ -1,0 +1,15 @@
+gate,name,cnn_pass,vit_pass,total_pass,total,rule,result
+H1,规律泛化 (FullGap Dense64 EI on gap),3,3,6,6,6/6: rmse<=0.30 & mrr>=0.80 & rmse<amort,PASS
+H2,提取器误差定位 (MSE_EI <= 0.3*MSE_am),3,3,6,6,>=5/6: mse_ei <= 0.3*mse_am,PASS
+H3a,密集测量改善规律 (EI64 <= EI5 on gap),3,3,6,6,>=4/6: EI64 <= EI5,PASS
+H3b,线性坐标头改善缺口 (Linear < Tanh),1,2,3,6,>=4/6: RatioLinear < RatioTanh,FAIL
+H3,密集退步机制 (H3a & H3b),1,2,3,6,H3a & H3b both pass,PARTIAL
+H4,无标签残差监测 (Spearman>=0.60 & >|train|),0,0,0,1,rho_sel=0.585>=0.60 & |rho_tr|=0.194<rho_sel,FAIL
+H5,目标不变性 (id Dense64 EI_corr 4条件<=0.30),3,3,6,6,"6/6: bg,fg,contrast,pos <= 0.30",PASS
+H6,端到端缺口泛化 (P3 Rand-Dense64),0,0,0,6,3/3 in cnn or vit: fresh&gap <=0.30 & MRR>=0.80 & var>1e-6,FAIL
+H7,端到端视觉不变性 (P4 Corr vs Raw),0,0,0,6,3/3 in cnn or vit: disk&4cond<=0.30 & >=20% better than Raw,FAIL
+H8,视觉信息保留 (P4 CorrMarg R2>=0.90 & H7),0,0,0,6,"3/3 in cnn or vit: x,y,fg,bg R2>=0.90 & H7 met",FAIL
+G3_P3_RandDense64,历史G3风格 (P3_RandDense64),0,0,0,6,fresh<=0.30/0.80 + controls,FAIL
+G5_P3_RandDense64,历史G5缺口风格 (P3_RandDense64),0,0,0,6,gap<=0.30/0.80 & deep/C/D/cross<=0.45,FAIL
+G3_FullGap_EI_hybrid,历史G3风格 (FullGap_EI_hybrid),3,3,6,6,fresh<=0.30/0.80 + controls,PASS
+G5_FullGap_EI_hybrid,历史G5缺口风格 (FullGap_EI_hybrid),3,3,6,6,gap<=0.30/0.80 & deep/C/D/cross<=0.45,PASS

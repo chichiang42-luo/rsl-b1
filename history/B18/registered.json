@@ -1,0 +1,59 @@
+{
+  "version": "RSL-v0.2-Stage-B1.8-Formal-v1.0",
+  "sealed_at_utc": "2026-12-24T08:04:09.132710+00:00",
+  "sealed_epoch": 1798099449.13271,
+  "formal_weights_present_at_seal": 0,
+  "locked_hyperparams": {
+    "best_head": "H1_RawAffine",
+    "main_steps": 320,
+    "vis_steps": 420,
+    "cnn_cm_steps": 495,
+    "vit_cm_steps": 370,
+    "md_steps": 450,
+    "selection_r1_steps": 300,
+    "selection_r2_steps": 600,
+    "coevo_tau_val": 0.0012,
+    "coevo_temp": 0.0003,
+    "coevo_max_split": 0.06,
+    "coevo_min_curv": 0.001,
+    "coevo_burn_in_frac": 0.25,
+    "head_causal_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "formal_fresh_seeds5": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "formal_fresh_seeds3": [
+      101,
+      102,
+      103
+    ]
+  },
+  "protocol_sha256": "a405c558ba7a5bc9ccc4cd870b620c47331768e7fc1154ffb55df5761dc3c350",
+  "files_sha256": {
+    "B18/protocol.md": "a405c558ba7a5bc9ccc4cd870b620c47331768e7fc1154ffb55df5761dc3c350",
+    "B18/math.md": "12c769b16bdda489501c64cc6088070c4881c0fe1904bf8f677065341322b5c5",
+    "B18/common.py": "579cfa2517383f629939724b569b41e6f9273a10cff348c139d26ea84d8893ea",
+    "B18/data_b18.py": "fad8e773f9c31593900c0dfc40ee870aae44fc45d9b44710911beb2257ba6c1b",
+    "B18/pilot_b2.py": "d041725f897d6276414debd70f5d5386ac066b6e0386b9177ba313b320607d6c",
+    "B18/pilot_c.py": "509c6831a4a288c577ae5eef18b005d223364aaff2378c762afdef09c8534102",
+    "B18/exp_head_causal.py": "8931da9cb7a85c15976e43e898c2cedd809a44392c1a191ac20615b761db8412",
+    "B18/exp_native_and_minimal.py": "ce374feb763720237e8071a101784d87251b347ab18d29860c32bc4d1f33e76a",
+    "B18/exp_supervision.py": "308411a2a3cbd13b13732c70e2770948efb8a9d950497310c7a0e78e42e0eebc",
+    "B18/exp_coevolution.py": "b14e4187a9951500f9a98b6acc6089d5edb452c4f5ac2af2009804a9b39ffaaf",
+    "B18/exp_multidim.py": "164a315cbb211eebead5e0bc99bbebf5adf652cc612baa4da87239b145b8e785",
+    "B18/exp_selection.py": "cb6c8714588dcec671950d557996c0668a23c567949b6fd1265c880e197eeeb7",
+    "B18/results/pilot_head_causal.csv": "907bf9b2acb47e62986edfa17d03c30809a860b3b7e0b5fe72cd8705bd42976d",
+    "B18/results/pilot_minimal_mech.csv": "66a1b64fe8b123cc243f2a415bc1fc6f9d2b55f8b788d676a121885c7519e9c6",
+    "B18/results/pilot_compute_calibration.json": "3ab53c9610e10812a9e1cbf4ee26c92c9d44e23fd2a9e9d818ddc423838dce1f",
+    "B18/results/pilot_coevo.csv": "cbb279dd355b980a68968461e29e8f43db7252b62e37846766ccbd843ad0a852"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "time": "2026-12-16T16:46:42.901934+08:00",
+  "sha256": {
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Clustered_cnn_42_42_AE.pt": "03b326d6b008ff4ecd9c1f0e95d77ac76ee789997d0b28562583ea1ba6ba3b48",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Clustered_cnn_42_42_Geo.pt": "a5afac0b98b186a10df6a3332bf17d32acfc649bec85e7881fd9d9a27af7d917",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Clustered_vit_42_42_AE.pt": "daade0ceb70bf646d6a49937c71c4f019bc06425067e65ccca763ae13e197481",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Clustered_vit_42_42_Geo.pt": "41b91d8418a3787d2882142ae8e6528914d107b21e8200bc988798309b2a1e9a",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Holdout_cnn_42_42_AE.pt": "d07802a1f59cb8ea185b06d93753386de8010790c8fdae398986bd6bf5262de8",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Holdout_cnn_42_42_Geo.pt": "7ea7baa027627272be94f3bb445411ff9f41324b341714e715792c308b1715d0",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Holdout_vit_42_42_AE.pt": "1f4fb3a548391fc34bc2981c5e2cb5f7e23e035d50a5fa3d06db6d7add2142f1",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Holdout_vit_42_42_Geo.pt": "bb7852c0272644a6e6a8cdd2ce8fd7afcb0058837d8ca700a69284163680376b",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\id_cnn_42_42_Clock.pt": "35468529ec0b2c8c2ba88e1af08d6c5bdcc0a9f8067af3b39b0c5fa7e7a65f7d",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\id_cnn_42_42_Order.pt": "7dcc98eab0955475aa751c4460742beb76aafe18a4cea405d7ba12f09adeb258",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\id_cnn_42_42_Speed.pt": "15113c89c34f93803d15e963931d9953f02f5e977f8ffadd5dec65610a160e08",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\id_vit_42_42_Clock.pt": "94ff68baa5aaaee4e5bb898a606c4d55d3d7d269483d0c7cd44c907ad5323738",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\id_vit_42_42_Order.pt": "fa9c7e0c11c3e5b1703c46afc8d78eee72347f4ce7c9ea78350dcf3436a36bd9",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\id_vit_42_42_Speed.pt": "f75cd871ad942dc8bf990f6382908e6e73bf9b32ad43cdc80aae8390a0758892",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Nonuniform_cnn_42_42_AE.pt": "1f34dc6d76309b35bdd967374c52b14e184a47ea52be62503ffa0a1da81be101",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Nonuniform_cnn_42_42_Geo.pt": "2694c3c059b5bdfd3caa6cbd5cd3de0fa5bec884606bb84087a02a9cb8348acd",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Nonuniform_vit_42_42_AE.pt": "f8d3efc00c14bf2b50f8f6c0ba35fadbd3f3af3b3798b01a1809faf1ff78d502",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Nonuniform_vit_42_42_Geo.pt": "59de36998ca88ab910f936adb08fdd0c101da965bbc857a4941eaf14e9652e15",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Uniform_cnn_42_42_AE.pt": "8d50cd8bb97db5602fd402bf18177634592ea4bed9b3c6ee5442d6547188a21d",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Uniform_cnn_42_42_Geo.pt": "a15f71ea9d2cc567f3b71e052472f68f70b8a7e83647b26842645253166dc52e",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Uniform_vit_42_42_AE.pt": "87de7404968bd51e0b3f4ca2ea1baaf4ffb26b05dc265955ef21d66cc2d5dd48",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\Uniform_vit_42_42_Geo.pt": "8ffbc6e1681f4b0d0b71470a12d436e8000680d92b8e004ba1d729d64614036d",
+    "outputs\\rsl_v02\\stage_b1_1\\configs\\phase6.csv": "aa57465de4f38bb5c5ee8beed000bbb7326fa6454762dac3ef7983e8e209c26c"
+  }
+}

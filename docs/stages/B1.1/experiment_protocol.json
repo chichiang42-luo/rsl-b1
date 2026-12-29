@@ -1,0 +1,21 @@
+{
+  "version": "B1.1",
+  "budget": {
+    "steps": 1600,
+    "init": "rescaled",
+    "data": "21ebeb794da90761e15c9c7d0564d00092c885da5b64b4042bf81bef554d3c76"
+  },
+  "seed": [
+    42,
+    43,
+    44
+  ],
+  "sources": "D01 CNN and ViT per dataset. k=1; head seed paired and crossed for 42/43. No encoder updates.",
+  "optimizer": "Adam .005 batch 256 final. h 128-16 tanh-1 or linear, linear G bias zero weight /sqrt128 unless Default. AE only preserve, WA same on W first endpoint, Wdiff literal B1 A+P. Only raw parallelogram. S0 A+raw. S1 A+raw on standardized latent. S2 A+ratio. Shuffle uses S1.",
+  "scale": "epsilon=1e-8, lambda=1, S1 differentiable four-endpoint batch moments then frozen all train statistics. S2 same differentiable population variance denominator. Geo train batch scale on A, local 32-NN z edge L2 stress divided by training mean squared edge length plus reconstruction. Uniformize piecewise linear mid-ECDF of AE. No labels.",
+  "distribution": "train and validation per original task. Stress downstream training only n=3000 without replacement, seed 1717, Uniform, increasing weights .1+(r-5)/19, two peaks .04+exp(-((r-9)/1.45)^2)+exp(-((r-19)/1.45)^2), Holdout outside [12,18]. No resampling information to learner. Original D01 fixed.",
+  "observation": "Order uses increasing sorted frames with weak ranking hinge. Clock assumes consecutive equal time, actual velocity variable, impose equal differences. Speed uses nearest constant radius increments. See prepare.py.",
+  "graph": "32NN symmetric train z, check components, bridge across adjacent PC1 if disconnected. Double sweep shortest distance, OOS inverse distance 4NN.",
+  "splits": "See configs/splits.json. Full new center circles 64x supersampling, per integer bin sampled with rejection. fresh seed261216 n1140, gap seed261217 n600, shift seed261218 n874. No change in renderer. New true targets for evaluation only.",
+  "evaluation": "B1 train-only probes and 2048 trials, 32-way. Additive and 10 log(r) multiplicative. Fresh, shift on id. gap and mixed fresh on gap. Stress uses fresh and gap where relevant. Legacy regression diagnostics separate."
+}

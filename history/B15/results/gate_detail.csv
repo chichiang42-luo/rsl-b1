@@ -1,0 +1,50 @@
+gate,arch,seed,metric,val1,val2,ref,passed
+H1_LawGeneralization,cnn,42,gap_ei_rmse/mrr_vs_am,0.0294826491169176,0.99755859375,0.3193503083968261,True
+H1_LawGeneralization,cnn,43,gap_ei_rmse/mrr_vs_am,0.0294235109991109,0.99755859375,0.3455912827756732,True
+H1_LawGeneralization,cnn,44,gap_ei_rmse/mrr_vs_am,0.0292729537325412,0.997802734375,0.181571131982125,True
+H1_LawGeneralization,vit,42,gap_ei_rmse/mrr_vs_am,0.0295520889683237,0.99755859375,2.250735759082205,True
+H1_LawGeneralization,vit,43,gap_ei_rmse/mrr_vs_am,0.0294748170841983,0.997802734375,0.8359406258247986,True
+H1_LawGeneralization,vit,44,gap_ei_rmse/mrr_vs_am,0.0292554916821677,0.997802734375,0.8276108661803634,True
+H2_ExtractorLocalization,cnn,42,mse_ei/mse_amort,0.0085231145974922,0.2875722071046436,0.3,True
+H2_ExtractorLocalization,cnn,43,mse_ei/mse_amort,0.0072487551441822,0.2730121109131729,0.3,True
+H2_ExtractorLocalization,cnn,44,mse_ei/mse_amort,0.0259919875526319,0.1382453302037348,0.3,True
+H2_ExtractorLocalization,vit,42,mse_ei/mse_amort,0.0001723960652243,1.6527111711728355,0.3,True
+H2_ExtractorLocalization,vit,43,mse_ei/mse_amort,0.0012432296903648,0.6331623949146061,0.3,True
+H2_ExtractorLocalization,vit,44,mse_ei/mse_amort,0.0012495753075928,0.6580951717442266,0.3,True
+H3a_DenseLawBetter,cnn,42,ei64_vs_ei5_gap_rmse,0.0294826491169176,,0.0837795068904121,True
+H3b_LinearHeadBetter,cnn,42,lin_vs_tanh_gap_rmse,0.2830274250059392,,0.3193503083968261,True
+H3a_DenseLawBetter,cnn,43,ei64_vs_ei5_gap_rmse,0.0294235109991109,,0.1145898259937157,True
+H3b_LinearHeadBetter,cnn,43,lin_vs_tanh_gap_rmse,0.8447824460051353,,0.3455912827756732,False
+H3a_DenseLawBetter,cnn,44,ei64_vs_ei5_gap_rmse,0.0292729537325412,,0.0984577237861152,True
+H3b_LinearHeadBetter,cnn,44,lin_vs_tanh_gap_rmse,2.2886716349983085,,0.181571131982125,False
+H3a_DenseLawBetter,vit,42,ei64_vs_ei5_gap_rmse,0.0295520889683237,,0.0886112950096782,True
+H3b_LinearHeadBetter,vit,42,lin_vs_tanh_gap_rmse,0.7404046421537739,,2.250735759082205,True
+H3a_DenseLawBetter,vit,43,ei64_vs_ei5_gap_rmse,0.0294748170841983,,0.1201894654681186,True
+H3b_LinearHeadBetter,vit,43,lin_vs_tanh_gap_rmse,0.8423124708477607,,0.8359406258247986,False
+H3a_DenseLawBetter,vit,44,ei64_vs_ei5_gap_rmse,0.0292554916821677,,0.1000191356104846,True
+H3b_LinearHeadBetter,vit,44,lin_vs_tanh_gap_rmse,0.8125653997483476,,0.8276108661803634,True
+H4_UnlabeledMonitor,all,0,spearman_sel_gap_vs_train_loss,0.5853281853281854,0.19382239382239383,0.6,False
+H5_TargetInvariance,cnn,42,max_4cond_ei_corr_rmse,0.0320171832321876,0.996337890625,0.3,True
+H5_TargetInvariance,cnn,43,max_4cond_ei_corr_rmse,0.0319657109183416,0.996337890625,0.3,True
+H5_TargetInvariance,cnn,44,max_4cond_ei_corr_rmse,0.0318097545459047,0.996337890625,0.3,True
+H5_TargetInvariance,vit,42,max_4cond_ei_corr_rmse,0.0320191218368333,0.996337890625,0.3,True
+H5_TargetInvariance,vit,43,max_4cond_ei_corr_rmse,0.031947709211783,0.996337890625,0.3,True
+H5_TargetInvariance,vit,44,max_4cond_ei_corr_rmse,0.0317831034898156,0.996337890625,0.3,True
+H6_E2EGap,cnn,42,fresh_and_gap_rmse/mrr,6.104875088529983,0.2134049348320165,3.630843833939639,False
+H6_E2EGap,cnn,43,fresh_and_gap_rmse/mrr,5.537882146448085,0.2947466923905661,3.097217102935965,False
+H6_E2EGap,cnn,44,fresh_and_gap_rmse/mrr,4.308016877405424,0.2490238933588224,2.611222618477208,False
+H6_E2EGap,vit,42,fresh_and_gap_rmse/mrr,3.0450232938919277,0.2188466785524065,1.989227176267388,False
+H6_E2EGap,vit,43,fresh_and_gap_rmse/mrr,4.393500045658292,0.1643010633598356,2.639044298024014,False
+H6_E2EGap,vit,44,fresh_and_gap_rmse/mrr,6.1235188516358665,0.1446557895776563,3.806539350917314,False
+H7_E2EInvariance,cnn,42,max_4cond_corr/min_imp_vs_raw,0.7734869231763435,0.8393904363038133,1.0484198533486342,False
+H7_E2EInvariance,cnn,43,max_4cond_corr/min_imp_vs_raw,0.8635192438323283,0.8061269280120583,0.975510868658306,False
+H7_E2EInvariance,cnn,44,max_4cond_corr/min_imp_vs_raw,1.3682324286916037,0.697224583696285,1.2014876373990755,False
+H7_E2EInvariance,vit,42,max_4cond_corr/min_imp_vs_raw,3.876361328917655,-0.02062835587828644,3.724285926767125,False
+H7_E2EInvariance,vit,43,max_4cond_corr/min_imp_vs_raw,1.2791215430017115,0.5900721265276186,1.374514298650808,False
+H7_E2EInvariance,vit,44,max_4cond_corr/min_imp_vs_raw,2.8777061058066966,0.38198764860252016,2.333767375432511,False
+H8_InfoRetention,cnn,42,min_r2_xyfgbg / max_4cond_rmse,0.7510749272616539,2.8964840643574177,0.9,False
+H8_InfoRetention,cnn,43,min_r2_xyfgbg / max_4cond_rmse,0.7250904525022686,1.2247816814163677,0.9,False
+H8_InfoRetention,cnn,44,min_r2_xyfgbg / max_4cond_rmse,0.7300574710636933,2.30247607486596,0.9,False
+H8_InfoRetention,vit,42,min_r2_xyfgbg / max_4cond_rmse,0.7734363681763441,4.495133575075046,0.9,False
+H8_InfoRetention,vit,43,min_r2_xyfgbg / max_4cond_rmse,0.7643041598983994,2.210343781818114,0.9,False
+H8_InfoRetention,vit,44,min_r2_xyfgbg / max_4cond_rmse,0.7688852779924371,2.854038624704933,0.9,False

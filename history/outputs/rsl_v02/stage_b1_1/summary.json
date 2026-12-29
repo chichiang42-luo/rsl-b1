@@ -1,0 +1,62 @@
+{
+  "verdict": "PARTIAL",
+  "G0": true,
+  "G1": false,
+  "G2": true,
+  "G3": false,
+  "G4": false,
+  "G5": false,
+  "G6": false,
+  "B2": false,
+  "protocols": {
+    "Geo": {
+      "3": {
+        "passed": 1,
+        "n": 24,
+        "all": false
+      },
+      "4": {
+        "passed": 0,
+        "n": 12,
+        "all": false
+      }
+    },
+    "S1": {
+      "2": {
+        "passed": 6,
+        "n": 6,
+        "all": true
+      },
+      "4": {
+        "passed": 0,
+        "n": 12,
+        "all": false
+      }
+    },
+    "Uniformize": {
+      "3": {
+        "passed": 0,
+        "n": 24,
+        "all": false
+      },
+      "4": {
+        "passed": 0,
+        "n": 12,
+        "all": false
+      }
+    }
+  },
+  "pilot": 16,
+  "formal": 182,
+  "reused": 4,
+  "unique_runs": 194,
+  "score_rows": 1505,
+  "subset_rows": 14902,
+  "fresh_images": 2614,
+  "paired": [
+    42,
+    43,
+    44
+  ],
+  "steps": 1600
+}

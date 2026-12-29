@@ -1,0 +1,358 @@
+{
+  "at": "2026-12-28T07:19:09.126955+00:00",
+  "seconds": 110.70368219999364,
+  "rows": 1185,
+  "max_abs_delta": 0.0,
+  "runs": [
+    {
+      "key": "scalar_31901_A0",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31901_A1",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31901_A2",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31901_A4",
+      "rows": 21,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31901_A5",
+      "rows": 21,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31901_A6",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31902_A0",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31902_A1",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31902_A2",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31902_A4",
+      "rows": 21,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31902_A5",
+      "rows": 21,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31902_A6",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31903_A0",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31903_A1",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31903_A2",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31903_A4",
+      "rows": 21,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31903_A5",
+      "rows": 21,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31903_A6",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31904_A0",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31904_A1",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31904_A2",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31904_A4",
+      "rows": 21,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31904_A5",
+      "rows": 21,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31904_A6",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31905_A0",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31905_A1",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31905_A2",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31905_A4",
+      "rows": 21,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31905_A5",
+      "rows": 21,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "scalar_31905_A6",
+      "rows": 35,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31901_A0",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31901_A1",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31901_A2",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31901_A4",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31901_A5",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31901_A6",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31902_A0",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31902_A1",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31902_A2",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31902_A4",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31902_A5",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31902_A6",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31903_A0",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31903_A1",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31903_A2",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31903_A4",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31903_A5",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31903_A6",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31904_A0",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31904_A1",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31904_A2",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31904_A4",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31904_A5",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31904_A6",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31905_A0",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31905_A1",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31905_A2",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31905_A4",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31905_A5",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "probe_31905_A6",
+      "rows": 7,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "feedback_31901_all",
+      "rows": 9,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "feedback_31902_all",
+      "rows": 9,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "feedback_31903_all",
+      "rows": 9,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "feedback_31904_all",
+      "rows": 9,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "feedback_31905_all",
+      "rows": 9,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "bridge_31901_all",
+      "rows": 4,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "bridge_31902_all",
+      "rows": 4,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "bridge_31903_all",
+      "rows": 4,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "bridge_31904_all",
+      "rows": 4,
+      "max_abs_delta": 0.0
+    },
+    {
+      "key": "bridge_31905_all",
+      "rows": 4,
+      "max_abs_delta": 0.0
+    }
+  ]
+}

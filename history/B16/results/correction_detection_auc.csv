@@ -1,0 +1,7 @@
+arch,seed,auc_learned_vs_random,auc_learned_vs_additive,accept_learned,reject_random,reject_additive
+cnn,42,1.0,1.0,1.0,1.0,0.0
+cnn,43,1.0,1.0,1.0,1.0,0.0
+cnn,44,1.0,1.0,1.0,1.0,0.0
+vit,42,1.0,1.0,1.0,1.0,0.0
+vit,43,1.0,1.0,1.0,1.0,0.0
+vit,44,1.0,1.0,1.0,1.0,0.0

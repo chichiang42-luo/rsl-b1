@@ -1,0 +1,51 @@
+{
+  "datasets": [
+    "circles_v1",
+    "circles_radius_holdout"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "arch": [
+    "cnn",
+    "vit"
+  ],
+  "group": "D01",
+  "k": 1,
+  "references": "frozen A/B/D01 and their differences, pixel PCA128 -> PC1, raw pixel difference retrieval, .01 Stage A explicit and historical AE, matched reconstruction AE diff, constant, random R",
+  "h": "128->16 tanh->1 primary; linear sensitivity on diff/local/Wtransfer/Wdiff",
+  "R": "2->8 tanh->1 or quadratic [1,a,b,a²,ab,b²] or b-a",
+  "T": "c+q fixed",
+  "G": "linear 1->128",
+  "modes": [
+    "only",
+    "preserve",
+    "diff",
+    "local",
+    "explicit",
+    "Wdiff",
+    "Wtransfer",
+    "Wexplicit"
+  ],
+  "data": "original full train/val; train mean and sqrt covariance trace; test after freeze. Independent encoders per split design.",
+  "grouping": "W only: 4 distinct, abs(start gap)>=0.5 px, abs(delta)>=0.1, both magnitudes outside [2,3], nearest D, mismatch <=0.01 px, indices only. U random triples. Evaluation matched within test, no amplitude exclusion.",
+  "objectives": {
+    "C": "mean of identity, inverse, composition squared errors",
+    "A": "mean squared Euclidean reconstruction of normalized z on A",
+    "P": "mean squared Euclidean G(h(C)+qAB) vs fixed normalized zD. U local uses C=A,D=B. W grouped.",
+    "only": "C",
+    "preserve": "A+C",
+    "diff": "A",
+    "local": "A+P",
+    "explicit": "A+P",
+    "Wdiff": "A+P",
+    "Wtransfer": "A+P",
+    "Wexplicit": "A+P"
+  },
+  "optimizer": "Adam lr .005, batch 256, 400 steps, fixed final; same iid stream per seed within protocol; validation every 40; no tuning",
+  "prune": "set |coefficient|<.01 to zero if validation objective <=1.01x original; no refit",
+  "probes": "train-only centered unit trace OLS rcond 1e-8 and fixed tanh32 seed34194 ridge 1e-6 per row, primary nonlinear",
+  "evaluation": "2048 test matched transfers; 32-way retrieval with 1 match and 31 random distractors >=.1 px away in signed delta, no shared endpoints within trial, seeded tie break. random chance analytic. 4096 random pairs/triples. Interior [13,17], W unseen 2-3 separately. No pooling across datasets."
+}

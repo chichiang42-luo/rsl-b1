@@ -1,0 +1,11 @@
+{
+  "registered_at": "2026-12-21T20:55:23.486599+08:00",
+  "protocol_sha": "e27a99895cf6edd12f71c76f29412864f7e06106c02a9dbef921cb03e7895977",
+  "files": {
+    "B16/protocol.md": "e27a99895cf6edd12f71c76f29412864f7e06106c02a9dbef921cb03e7895977",
+    "B16/audit.py": "109ffa7ddb3e381dce5fd1550578b8ba4b10514262394990a914edbcefb0874d",
+    "B16/common.py": "789045f2ba4b25b4e6c0c9c8ccfe499611a05426ecdd79b32ac3af6c07cf4282",
+    "B16/correction.py": "aa8e3c11fd724e809497aa3b7c8db46f391cc603916cb76e8d6316e8e1ab108b",
+    "B16/data_new.py": "a3c92ff1b49c6f3121b8b7904ac384302c18b18635c4721f29c92a7987b15341"
+  }
+}

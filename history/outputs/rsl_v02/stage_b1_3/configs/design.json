@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-17T15:00:09.087519+08:00",
+  "sha256": {
+    "outputs\\rsl_v02\\stage_b1_3\\configs\\images.json": "5d02371b6097a23081a4339bc151f75f1f6dcc5c35af19fd5a984e726f2811ac",
+    "outputs\\rsl_v02\\stage_b1_3\\configs\\matrix.csv": "7fb6b0fe2939042ca6b0b2eab8b6e913d6641722db643edbb0e34a5e8bc0b7fb",
+    "outputs\\rsl_v02\\stage_b1_3\\constraint_manifest.json": "d00fdc50353231786037d9e9b766fa6f07e461d29bd684668b36861c581179da",
+    "outputs\\rsl_v02\\stage_b1_3\\experiment_protocol.json": "c88d93c20e79deab17e1edbb6cd1e8d37c78089a65558806be5eac55448d9a9e",
+    "outputs\\rsl_v02\\stage_b1_3\\selection_rules.json": "fa10f6004dab93a34f76d617f5e9b1f48fb7752ed4d46d3db5bd9cfefdfa526c",
+    "outputs\\rsl_v02\\stage_b1_3\\success_criteria.json": "7146dee0bca41942d218e8c65341751fa805eb8a50b5bbf1b5440654750a6331",
+    "scripts\\stage_b1_3\\design.py": "072af898b5695b3b1ecdae559d5b65a7aabf62c004eb5bb4eb8077af6c57fac7"
+  }
+}

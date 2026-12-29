@@ -1,0 +1,107 @@
+{
+  "b18_audit": {
+    "b18_manifest_files": 1263,
+    "b18_manifest_mismatches": 0,
+    "b18_protocol_sealed_ok": true,
+    "b18_weights_count": 1140,
+    "n_recomputed_stats": 92,
+    "n_calibration_rows": 10,
+    "n_errata": 11,
+    "report_hardcoded_lines": 63,
+    "report_idxmin_hits": 6,
+    "analysis_test_min_hits": 24,
+    "ood_eval_row_collapses": 103,
+    "ood_unique_run_collapses": 13,
+    "ood_true_train_collapses_excl_autoenc_bug": 3,
+    "sup_eval_row_collapses": 36,
+    "sup_unique_new_collapses": 3,
+    "vit_h1_pool_vs_h0_p": 0.052117,
+    "cnn_h1_bo_vs_h0_mean": 0.255071,
+    "cnn_h3_bp_vs_h0_mean": 0.228688,
+    "vit_h1_bp_vs_h0_mean": 0.126604,
+    "cnn_d5_imp_ei": 0.0432,
+    "cnn_d5_weak_ei": 0.038868,
+    "vit_d5_imp_ei": 0.038094,
+    "vit_d5_weak_ei": 0.04028,
+    "sel_cv1se_minimal_hit": 0.35,
+    "sel_cv1se_beh_curve_ok": 1.0,
+    "sel_min20_minimal_hit": 0.6
+  },
+  "h2": {
+    "op1_max_err": 0.08966,
+    "n_coords_beating_op0": 8
+  },
+  "h3": {
+    "u_mean": 0.3424,
+    "f20_mean": 0.3748,
+    "rnd_mean": 1.0531,
+    "fh0_mean": 2.2471,
+    "fh1_mean": 0.3474,
+    "fh5_mean": 0.9521,
+    "r1_h0_rate": 0.0,
+    "r2_lin_rate": 1.0,
+    "r3_nonlin_rate": 0.0,
+    "same_br_sample": 0.8208
+  },
+  "h4": {
+    "stab_collapses": 0,
+    "unstab_collapses": 1,
+    "total_stab_runs": 10
+  },
+  "h6": {
+    "beh_unlab": 0.9,
+    "min_unlab": 0.45,
+    "min_hyb20_r": 0.4,
+    "min_hyb20_md": 0.5,
+    "act_sep": 1.483,
+    "rnd_sep": 1.412
+  },
+  "h8": {
+    "mr64": 0.20758,
+    "mr128": 0.10386,
+    "e_class_achieved": false
+  },
+  "h9": {
+    "r6_comb": 0.3969,
+    "r6f_comb": 0.3969,
+    "r0_comb": 1.7239,
+    "r2_comb": 0.4009,
+    "r4_comb": 0.5178,
+    "r7_comb": 0.209,
+    "beats_r4": false,
+    "beats_r7": false,
+    "fresh_gap": 0.0,
+    "mech_class": "一次性结构选择/受限迭代优化（未超越全部计算匹配基线）"
+  },
+  "collapse_audit": {
+    "dir_c_unique_models": 196,
+    "dir_c_unique_collapses": 1,
+    "dir_c_eval_rows": 908,
+    "dir_c_eval_row_collapses": 4,
+    "dir_b_unique_heads": 370,
+    "dir_b_unique_collapses": 2,
+    "dir_g_unique_runs": 45,
+    "dir_g_unique_collapses": 0
+  },
+  "recommendation": {
+    "stage": "RSL v0.2 Stage B1.9",
+    "decision": "HOLD_STAGE_B1_FURTHER_WORK",
+    "rationale": "核心 P0 假设未达进入门槛（H1–H5 PASS=2/5，FAIL=[]，未 PASS 项=['H3', 'H4', 'H5']），按预注册纪律暂缓进入 Stage B2。",
+    "verdicts": {
+      "H1": "PASS",
+      "H2": "PASS",
+      "H3": "PARTIAL",
+      "H4": "PARTIAL",
+      "H5": "PARTIAL",
+      "H6": "FAIL",
+      "H7": "FAIL",
+      "H8": "PARTIAL",
+      "H9": "PARTIAL"
+    },
+    "pass_count": 2,
+    "partial_count": 5,
+    "fail_count": 2,
+    "not_tested_count": 0,
+    "total_paired_comparisons": 105
+  }
+}

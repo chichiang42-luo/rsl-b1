@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-17T10:15:24.938221+08:00",
+  "sha256": {
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_ConstantTarget.pt": "37688849440cbbf913e6fb9c6b2e2f832845ffe9688133548295f1c2152b7f56",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_Preserve.pt": "4e1d2c83a27b1c37facec7326aeb32086a40c8b9331b347c56a9d73e92b733dc",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_RandomTarget.pt": "0b96ed754ee8fad5f2915bbce425832c01420170d037e70b9d97a71d14473477",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_Shuffled.pt": "8f92a82c57138b644f39bae88467bd77010c1c07e89e605b71c453b0e10d586b",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_ConstantTarget.pt": "b09c323bf9302e1334972737963bdd0d7eab5748c330b7bbe7c4ee7febe0ad03",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_Preserve.pt": "c7a5f7e484cc06ff85d0c0ee24d2d235c8eef3414f9f258fe33eb94f6d3f8ad7",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_RandomTarget.pt": "236c23bbade7dc3f4b57264efa2a74957f35de3f4ba19840449580ca35019372",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_Shuffled.pt": "23c52f87c5963cccd2aa28cda41d93fcfd7ac7288a8be37016f7c0d1104ca0fa",
+    "outputs/rsl_v02/stage_b1_2/configs/phase5.csv": "640e34987f03a54308faed42796cdbf5235dd717b894485dbbd418328d21a764"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "primary": {
+    "W": "S1",
+    "U1": "Geo",
+    "U0": "Uniformize"
+  },
+  "secondary": "all others including S2, no promotion",
+  "no_test_selection": true,
+  "optimizer": "pilot_rule.json",
+  "unit": "per architecture and paired encoder/head seed. No pooling for gates. stress comparisons on matched subsets.",
+  "baseline": "G2 AE, WA and Shuffle. G3 strongest per metric of AE,PCA,z,Rank,Arc,PixelSum. G4 same plus Wdiff for W. Geometric Sqrt separately."
+}

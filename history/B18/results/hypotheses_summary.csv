@@ -1,0 +1,10 @@
+hypothesis,name,verdict,evidence
+H1,B1.7 历史纠偏与独立复算,PASS,完成 76 项配对统计重算、32 行 9 维计算预算审计、6 条数学定理纠偏与 10 条勘误表，历史 B14–B17 只读完整性通过。
+H2,预测头瓶颈因果验证（冻结编码器 0 标签）,PASS,"CNN Quot_H1_RawAffine(pseudo_base_only): 0.2551 vs H0 1.9629 px (-87.0%, wins=5/5, p=0.01085); VIT Quot_H1_RawAffine(pseudo_base_pool): 0.1266 vs H0 1.5343 px (-91.8%, wins=5/5, p=0.05212)"
+H3,从零端到端原生数学结构学习与架构归因,PARTIAL,"CNN H1=0.0832/H5=0.6691 vs H0=1.7707 px; vs Quot_AutoEnc=2.3586 (5/5); NewGap[8,12)=0.2507 px; VIT H1=0.3476/H5=0.2692 vs H0=3.0497 px; vs Quot_AutoEnc=2.3586 (5/5); NewGap[8,12)=0.6508 px"
+H4,最小真实监督与数学结构协同优势,FAIL,"CNN 1%: Hybrid_BaseOnly=0.1214 vs CM-Sup+Quot=0.2311 (3/5, +47.4%); CNN 5%: Hybrid_BaseOnly=0.1218 vs CM-Sup+Quot=0.0943 (2/5, -29.1%); VIT 1%: Hybrid_BaseOnly=0.2994 vs CM-Sup+Quot=0.2792 (2/5, -7.2%); VIT 5%: Hybrid_BaseOnly=0.2554 vs CM-Sup+Quot=0.2981 (3/5, +14.3%)"
+H5,最小统一数学结构训练机制与路径等价性,PARTIAL,"CNN L1_DirectStruct_Native=0.0832 vs B17-3Loss=0.7774 px (5/5); C1[Area_r2=3.950px(rho=1.0000), Inv_1overr=5.589px(rho=0.9998), Log_q=1.045px(rho=0.3721)]; VIT L2_SC_Answer_Native=0.1867 vs B17-3Loss=1.5376 px (5/5); C1[Area_r2=5.177px(rho=0.9083), Inv_1overr=7.286px(rho=0.9916), Log_q=1.331px(rho=0.7751)]"
+H6,结构不变性与完整视觉信息共存,PARTIAL,"CNN Vis_Quot_Native_L1: vis4=0.3241 vs Std=5.2766 (-93.9%), vs H0=1.4824 (5/5); full-z R2=0.9862, rank=1.0; VIT Vis_Quot_Native_L1: vis4=0.2221 vs Std=5.7015 (-96.1%), vs H0=1.7594 (5/5); full-z R2=0.9608, rank=1.2"
+H7,渐进式双向协同演化（严格 A–E 分级）,PARTIAL,冷启动解锁=True; 错误规律阻断=True(mean gate=0.0098); E类双向成立组数=0/10; CNN D5 Enc->Law EI: 0.0432 vs 0.0389 (1/5); VIT D5 Enc->Law EI: 0.0381 vs 0.0403 (4/5);
+H8,多维视觉关系迁移（椭圆与旋转矩形）,PARTIAL,CNN L2: 0.568 vs H0 2.708 (5/5); L5 RectSep: 216.913 vs SPD 5.286 (1/3); VIT L2: 1.153 vs H0 2.235 (5/5); L5 RectSep: 4.222 vs SPD 278.067 (2/3)
+H9,数学结构竞争、淘汰与无偏选择（探索性）,FAIL,"CV-1SE=35.0%, Norm-BIC=35.0%, MinLabel20=60.0% vs Old_B17_MDL=35.0%, Random=20.0%; OOD NRMSE=0.571 vs Fixed1D=0.921"

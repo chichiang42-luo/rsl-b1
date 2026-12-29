@@ -1,0 +1,14 @@
+{
+  "seed": 31901,
+  "threads": 4,
+  "batch": 32,
+  "epochs": 3,
+  "law_steps": 200,
+  "op_steps": 240,
+  "lr_enc": 0.0005,
+  "lr_head": 0.003,
+  "support": 256,
+  "ridge": 1.0,
+  "lag_count": 64,
+  "halfwidth_prior": 0.808
+}

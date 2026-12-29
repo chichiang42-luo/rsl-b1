@@ -1,0 +1,30 @@
+[
+  {
+    "seed": 31903,
+    "group": "A0",
+    "seconds": 14.64478600001894,
+    "init_hash": "da081895ff8309c92831734e9b4b8a3bd9f0a37e8f835c2aad4f1eced05be4c0",
+    "law_hash": "069a2ec6b1a20b84a4df1c434aacdc056bffcae1ffcc42dff1a9b057aba7063f",
+    "batch_hash": "4e14f0749c784d19f9946f3daedc0eb3dd8bf02ba92e7b41acbf2c0d58226327",
+    "steps": 384,
+    "batch": 32,
+    "images": 4096,
+    "enc_samples": 12288,
+    "gt_train_labels": 0,
+    "gt_law_selection": 0,
+    "gt_model_selection": 0,
+    "gt_validation": 0,
+    "enc_params": 1130656,
+    "deploy_params": 1130723,
+    "training_params": 1145753,
+    "encoder_macs": 3979264,
+    "law_lag_evals": 14352384,
+    "gflops_proxy": 294.301728768,
+    "file": "A0_31903.pt",
+    "sha": "97782a108cc6a44956ff354657926b69754e9d88ad4e738c954f1ec6aea9b483",
+    "op_seconds": 0.5426239000225905,
+    "op_params": 2,
+    "training_sha": "e0c537143df533864e16663f2d1912cbc78484407c0c0feda2d77540f8fc64c0",
+    "gflops_total": 302.82874879999997
+  }
+]

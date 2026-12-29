@@ -1,0 +1,32 @@
+{
+  "time": "2026-12-17T10:15:22.570377+08:00",
+  "sha256": {
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_Correlation.pt": "841aeaca73599be2132272cf5b61f9f8d7160286cd6c5006c732e4c6a6887d26",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_Exp.pt": "1fd6a6ce5a53bcb04ca16ff2f76219d9eaa85a4835684d5778121dfbe03f15a3",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_K2.pt": "88f8fdcee5b9d784565c5fcda221eb6725cccbd847f7f17448194d234d4e4518",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_K4.pt": "4ac43c450e25016f39201faca80bba9eab150f914d6ac4a96094397121bbd77e",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_LinearF.pt": "963531b263387785cda1834a337707cd4532717b82fc28f5b307b36805929317",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_LinearH.pt": "14d7d395bdbadfbe0ea0c5c9acbf13e324e67a01812e41516622cbb4d663763c",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_MultiHead.pt": "374e7f16afb7364cc406f7cd750ea4f819de37d4ab500608bbfe9d389c8a4ec0",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_Multiscale.pt": "96c98715e0bd2348cfbd50ca589fb23836df30c5e75639be8039c38c15929dd4",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_PolyF.pt": "373d12cb035b127eb91dd473710fb2bd9a4b379ea3a37528d1f3825ae981b9df",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_PositiveNet.pt": "6f05a1cc889f54233a512fc1c726c03b8d5f84dcfe106fd55033eb51560fb4a4",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_Scale.pt": "9ec527cc39f7b1a4fd9d2006bb91acf7680684b1edece173962de0b05a48827f",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_Spatial.pt": "09a11fb3e0f0d9b1a9cbf1ec2285be45fec7842432994d93225ba4878ff99004",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_cnn_42_True.pt": "bab0c76bbc0fce7f050ec3bac1b674a18411a03289ddf2dcfb3ae4bd6fd7fa2a",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_Correlation.pt": "f5f276d5e3bc6fcff3efe708ea43f4bebc01d1ef5a33e9d6af518e57b16529bb",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_Exp.pt": "0dbb5c307ee778e735f9b98724cf66c6c96d9696127928cf63f66b2140752506",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_K2.pt": "a043224c73fcd7c4495e841c00026b3eeadd178f28c3dec388d67d25e9c8072f",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_K4.pt": "93cafee6a88929298c860447b48d3c9796bd1c1414e33c937a219328ba945014",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_LinearF.pt": "fe575d5ed959f0f7544d9bf49142ccc5892e5d65c7da9adeac32bfa3767ad8dd",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_LinearH.pt": "cff94e12a43e185755815c93280e607f44038a0336f8d970314b54c77b2ee7ed",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_MultiHead.pt": "cc2910677083ab79f852f3ae1fea095103e91cefa2b5cb22fe3832268375aa7d",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_Multiscale.pt": "3986ac889e7da2f22f56e6d7513fdb14de904eaa52405e64f26c4559ddf3cede",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_PolyF.pt": "e3aabf7da5a3fd1de4913f2efbe9cdb7260edcc312668af5fbeee4938eaa88a4",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_PositiveNet.pt": "53f941f00c11a0cb5672d5c23ca1fa7785060c181bdfd352fc0b810d2989c45f",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_Scale.pt": "afc47278b8d30de4a59972370904a154af453d5232d287b11821612f294d9864",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_Spatial.pt": "aff74b8090d207c015e45d5bf1e19cada27f0a72338a5849f9343c820adc0c2e",
+    "outputs/rsl_v02/stage_b1_2/checkpoints/id_vit_42_True.pt": "ee5f7f0125f994bdc6fe01aa334a7c437ae0f155001edf2e28494ee9a8af71a4",
+    "outputs/rsl_v02/stage_b1_2/configs/phase4.csv": "0171714c415e742579945b208de39f7c6362c05d7ec3f7d153db2738988c592a"
+  }
+}

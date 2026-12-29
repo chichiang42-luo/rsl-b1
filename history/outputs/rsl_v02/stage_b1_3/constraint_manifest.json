@@ -1,0 +1,132 @@
+[
+  {
+    "constraint_id": "A1",
+    "mathematical_definition": "a>0",
+    "information_source": "h(z)",
+    "training_or_evaluation": "training",
+    "architectural_or_soft": "architectural",
+    "expected_property": "legal ratio",
+    "known_degenerate_solutions": "constant",
+    "required_assumptions": "positive support"
+  },
+  {
+    "constraint_id": "A2",
+    "mathematical_definition": "F(s/a)",
+    "information_source": "observed shifts",
+    "training_or_evaluation": "training",
+    "architectural_or_soft": "architectural",
+    "expected_property": "joint scale invariance",
+    "known_degenerate_solutions": "finite lookup, disjoint domains",
+    "required_assumptions": "overlap and injective target"
+  },
+  {
+    "constraint_id": "A3",
+    "mathematical_definition": "F nonincreasing",
+    "information_source": "disk prior",
+    "training_or_evaluation": "training",
+    "architectural_or_soft": "architectural",
+    "expected_property": "ordered profile",
+    "known_degenerate_solutions": "plateaus",
+    "required_assumptions": "solid disk only"
+  },
+  {
+    "constraint_id": "A4",
+    "mathematical_definition": "u in R",
+    "information_source": "frozen D01",
+    "training_or_evaluation": "training",
+    "architectural_or_soft": "architectural",
+    "expected_property": "low complexity",
+    "known_degenerate_solutions": "collapse or invertible warp",
+    "required_assumptions": "scalar diagnostic only"
+  },
+  {
+    "constraint_id": "A5",
+    "mathematical_definition": "T=c+b-a or mapped equivalent",
+    "information_source": "native or oracle",
+    "training_or_evaluation": "evaluation",
+    "architectural_or_soft": "architectural",
+    "expected_property": "limited operations",
+    "known_degenerate_solutions": "identity cycles",
+    "required_assumptions": "valid domain"
+  },
+  {
+    "constraint_id": "L1",
+    "mathematical_definition": "MSE(C,F)",
+    "information_source": "intact pixels",
+    "training_or_evaluation": "training",
+    "architectural_or_soft": "soft",
+    "expected_property": "predict profile",
+    "known_degenerate_solutions": "memorization",
+    "required_assumptions": "aligned rows"
+  },
+  {
+    "constraint_id": "L2",
+    "mathematical_definition": "E||G(u)-z||^2",
+    "information_source": "z",
+    "training_or_evaluation": "training",
+    "architectural_or_soft": "soft",
+    "expected_property": "retain features",
+    "known_degenerate_solutions": "nonlinear gauge",
+    "required_assumptions": "suitable decoder"
+  },
+  {
+    "constraint_id": "L3",
+    "mathematical_definition": "E|F(ka,ks)-F(a,s)|^2",
+    "information_source": "same two inputs",
+    "training_or_evaluation": "training",
+    "architectural_or_soft": "soft",
+    "expected_property": "scale invariance",
+    "known_degenerate_solutions": "constant, log-periodic",
+    "required_assumptions": "representative k and coverage"
+  },
+  {
+    "constraint_id": "E1",
+    "mathematical_definition": "Var(u)>1e-6 and retrieval",
+    "information_source": "frozen features and pairs",
+    "training_or_evaluation": "evaluation",
+    "architectural_or_soft": "test",
+    "expected_property": "exclude collapse",
+    "known_degenerate_solutions": "random variance",
+    "required_assumptions": "matched trials"
+  },
+  {
+    "constraint_id": "E2",
+    "mathematical_definition": "RMSE of transfer and composition",
+    "information_source": "r after freeze",
+    "training_or_evaluation": "evaluation",
+    "architectural_or_soft": "test",
+    "expected_property": "physical correctness",
+    "known_degenerate_solutions": "probe bias",
+    "required_assumptions": "train-only probes"
+  },
+  {
+    "constraint_id": "E3",
+    "mathematical_definition": "shift, gap and background RMSE",
+    "information_source": "held out images",
+    "training_or_evaluation": "evaluation",
+    "architectural_or_soft": "test",
+    "expected_property": "generalization",
+    "known_degenerate_solutions": "distribution shortcut",
+    "required_assumptions": "independent supports"
+  },
+  {
+    "constraint_id": "E4",
+    "mathematical_definition": "time, parameters, operations",
+    "information_source": "actual execution",
+    "training_or_evaluation": "evaluation",
+    "architectural_or_soft": "test",
+    "expected_property": "simplicity",
+    "known_degenerate_solutions": "hidden encoder cost",
+    "required_assumptions": "fixed hardware"
+  },
+  {
+    "constraint_id": "E5",
+    "mathematical_definition": "uA-uA=0, qAB+qBC=qAC",
+    "information_source": "arithmetic",
+    "training_or_evaluation": "evaluation",
+    "architectural_or_soft": "identity",
+    "expected_property": "none",
+    "known_degenerate_solutions": "every coordinate",
+    "required_assumptions": "not evidence"
+  }
+]

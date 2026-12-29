@@ -1,0 +1,31 @@
+{
+  "stage": "RSL v0.2 Stage B1.5",
+  "result": "PARTIAL",
+  "recommend_stage_B2": false,
+  "same_arch_H6_H7": {
+    "cnn": false,
+    "vit": false
+  },
+  "any_e2e_collapse": false,
+  "hypotheses": {
+    "H1": true,
+    "H2": true,
+    "H3a": true,
+    "H3b": false,
+    "H3": false,
+    "H4": false,
+    "H4_spearman_sel_gap": 0.5853281853281854,
+    "H4_p_sel_gap": 0.00017694387383089934,
+    "H4_spearman_train_loss": 0.19382239382239383,
+    "H5": true,
+    "H6": false,
+    "H6_cnn": false,
+    "H6_vit": false,
+    "H7": false,
+    "H7_cnn": false,
+    "H7_vit": false,
+    "H8": false,
+    "H8_cnn": false,
+    "H8_vit": false
+  }
+}

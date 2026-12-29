@@ -1,0 +1,17 @@
+{
+  "primary": "True shared joint for U1; Scale positive a for explicitly biased U1; u and log(a) secondary. AE-CDF for U0. Sqrt for G. S1 for W. Others diagnostic, never promoted.",
+  "gates": "Each architecture x paired seed separately. All six required, downstream four subsets seed42 only, no cross-seed stability claim for density.",
+  "benchmarks": [
+    "AE",
+    "AE-CDF",
+    "PCA",
+    "Arc",
+    "PixelSum",
+    "PixelSum-Rank",
+    "StatPC",
+    "ACLength",
+    "Geo",
+    "z"
+  ],
+  "scope": "Both fresh and shift ID, gap independent, mixed fresh for gap. B1.1 AE Geo Wdiff S1 on corresponding full data, O ID42. For density use B1.1 matching AE and Geo if available, Gap AE=Preserve. Reuse only already saved pilot 1600/6400 prefixes on ID fresh additive for budget sensitivity, never promoted. All registered jobs, keys from metrics.KEYS plus Sinh, spatial moment/perimeter/Sqrt, all scale variants, power and function library diagnostics."
+}

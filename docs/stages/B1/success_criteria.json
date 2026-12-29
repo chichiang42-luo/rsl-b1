@@ -1,0 +1,8 @@
+{
+  "G0": "no within-task pixel overlap/duplicates, support and provenance, all controls, finite metrics and independent formula max abs <=1e-5 (including reused explicit exports), reproducible",
+  "G1": "test u,q trace >1e-6, nonlinear radius and delta R2 >=.80, RMS response to shuffling either endpoint >=.05 q RMS; no identity-only claim",
+  "G2": "matched radius RMSE <=.90 best baseline and MRR > best; zero, random and shuffled q each increase RMSE >=10%",
+  "G3": "OOD must repeat G1-2 and improve absolute radius nonlinear RMSE >=10% vs best baseline including Stage A. Joint unseen factors required for full generalization.",
+  "G4": "R2 must meet G1/2 and OOD comparison, fewer total parameters vs R3 MLP and identical sign-aligned support across seeds; no inference from count alone",
+  "G5": "each primary judged separately, all three seeds and both architectures must pass. Mean & sample sd descriptive; PASS all gates, PARTIAL credible transfer missing generalization, FAIL no primary replicates ID G1-2 with valid engineering, INCONCLUSIVE invalid engineering or incomplete scalar tests. No B2."
+}

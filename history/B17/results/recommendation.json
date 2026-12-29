@@ -1,0 +1,126 @@
+{
+  "stage": "RSL v0.2 Stage B1.7",
+  "overall_verdict": "PARTIAL",
+  "recommend_stage_B2": false,
+  "any_collapse": false,
+  "directions_completed": {
+    "Direction_A_Structure_Internalization": "COMPLETED (5 seeds x 12 arms x 2 arch + ablations)",
+    "Direction_B_Strict_OOD_Generalization": "COMPLETED (8 splits incl. mirror gap, true extrap, indep renderer, combo)",
+    "Direction_C_Unified_Visual_Invariance": "COMPLETED (5 seeds x 5 arms + MeanStd ablation across 11 visual conditions)",
+    "Direction_D_Bidirectional_CoEvolution": "COMPLETED (VeryWeak35 5 seeds x 10 arms + Medium100 3 seeds x 4 arms + gate audit)",
+    "Direction_E_MultiDim_Structures": "COMPLETED (Level 2 5 seeds, Level 3/4/5 3 seeds incl. ImageMoments_2nd & FreeRelNet)",
+    "Direction_F_Autonomous_Selection": "COMPLETED (Exploratory 4 domains x 6 candidates x 3 seeds)"
+  },
+  "hypotheses": {
+    "H1": {
+      "cnn": "PASS",
+      "vit": "PASS",
+      "overall": "PASS"
+    },
+    "H2": {
+      "cnn": "PARTIAL",
+      "vit": "PARTIAL",
+      "overall": "PARTIAL"
+    },
+    "H3": {
+      "cnn": "PARTIAL",
+      "vit": "PARTIAL",
+      "overall": "PARTIAL"
+    },
+    "H4": {
+      "cnn": "PARTIAL",
+      "vit": "FAIL",
+      "overall": "PARTIAL"
+    },
+    "H5": {
+      "cnn": "PARTIAL",
+      "vit": "PARTIAL",
+      "overall": "PARTIAL"
+    },
+    "H6": {
+      "cnn": "PARTIAL",
+      "vit": "PARTIAL",
+      "overall": "PARTIAL"
+    },
+    "H7": {
+      "cnn": "FAIL",
+      "vit": "FAIL",
+      "overall": "FAIL"
+    },
+    "H8": {
+      "cnn": "PARTIAL",
+      "vit": "PASS",
+      "overall": "PARTIAL"
+    },
+    "H9": {
+      "cnn": "PARTIAL",
+      "vit": "N/A (共享轻CNN)",
+      "overall": "PARTIAL"
+    }
+  },
+  "compute_summary": {
+    "hardware": "Intel Core i5-11400H (12 logical cores / 6 physical), 25.48 GiB RAM, CPU-only PyTorch 2.5.1",
+    "total_training_runs": 568,
+    "total_wall_minutes": 277.31,
+    "total_process_hours": 10.37,
+    "modules": {
+      "pilot": {
+        "n_runs": 36,
+        "wall_s": 1003.9,
+        "process_s": 1795.7
+      },
+      "base5": {
+        "n_runs": 4,
+        "wall_s": 593.7,
+        "process_s": 1166.9
+      },
+      "dir_ab_primary": {
+        "n_runs": 110,
+        "wall_s": 4618.7,
+        "process_s": 8926.2
+      },
+      "dir_ab_mirror": {
+        "n_runs": 50,
+        "wall_s": 1776.6,
+        "process_s": 3305.5
+      },
+      "dir_ab_ablation": {
+        "n_runs": 24,
+        "wall_s": 1066.7,
+        "process_s": 2002.9
+      },
+      "dir_c": {
+        "n_runs": 46,
+        "wall_s": 2979.0,
+        "process_s": 5749.9
+      },
+      "dir_d": {
+        "n_runs": 140,
+        "wall_s": 3573.7,
+        "process_s": 6996.0
+      },
+      "dir_e_l2": {
+        "n_runs": 50,
+        "wall_s": 12.9,
+        "process_s": 3959.4
+      },
+      "dir_e_l3": {
+        "n_runs": 36,
+        "wall_s": 773.4,
+        "process_s": 3178.5
+      },
+      "dir_f": {
+        "n_runs": 72,
+        "wall_s": 240.0,
+        "process_s": 240.0
+      }
+    }
+  },
+  "b2_blockers": [
+    "严格未见半径缺口纯前向误差仍高于 0.30 px 绝对门槛 (CNN RSL-Unified 1.001 px, ViT 1.468 px; 镜像缺口呈明显不对称性)",
+    "标准无归一编码器在未见乘法暗前景上仍完全失效; RSL-Quotient 虽实现零漂移仿射不变性, 但 CNN fg (0.778) 与 ViT 位置 x/y (0.625/0.641) 保留尚未全过 0.85 线",
+    "预注册交替协同 Alt-Gated-Anchored 在极弱初态下遭遇冷启动门控死锁 (需先通过 Joint-Gated-Anchored 或 burn-in 调度解耦初始化与门控)",
+    "洁净实心椭圆上解析二阶矩 ImageMoments_2nd (0.015 px) 仍大幅领先纯前向神经网络 (1.37-2.62 px), 需在更一般非解析纹理/多对象结构中验证 RSL 独特优势"
+  ],
+  "next_stage_recommendation": "建议开展 Stage B1.8 聚焦突破: (1) 将 RSL-Quotient 仿射商纤维分解与尺度等变卷积/对数极坐标前向架构结合攻克 0.30 px 严格未见缺口墙; (2) 在非饱和多维规律上采用带 burn-in 调度的 Joint-Gated-Anchored 协同演化; (3) 将共享低维模板扩展至多对象空间关系与非解析纹理形状以超越解析图像矩基线。"
+}

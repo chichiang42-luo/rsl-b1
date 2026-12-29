@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 289" width="840" height="289" font-family="Microsoft YaHei, sans-serif"><title>严格域单步关系误差，五个种子和均值</title><rect width="840" height="289" fill="#f5f9fa"/>
+<text x="22" y="28" font-size="18" fill="#143c56" font-weight="700" text-anchor="start">同一套严格测试　/　加法与乘法平均误差</text>
+<text x="815" y="28" font-size="14" fill="#476377" font-weight="400" text-anchor="end">细点为种子　实线终点为均值　单位 px</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M199.00 52.00 L199.00 259.00"/>
+<text x="199.0" y="278" font-size="13" fill="#476377" font-weight="400" text-anchor="middle">0.00</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M301.00 52.00 L301.00 259.00"/>
+<text x="301.0" y="278" font-size="13" fill="#476377" font-weight="400" text-anchor="middle">0.16</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M403.00 52.00 L403.00 259.00"/>
+<text x="403.0" y="278" font-size="13" fill="#476377" font-weight="400" text-anchor="middle">0.33</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M505.00 52.00 L505.00 259.00"/>
+<text x="505.0" y="278" font-size="13" fill="#476377" font-weight="400" text-anchor="middle">0.49</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M607.00 52.00 L607.00 259.00"/>
+<text x="607.0" y="278" font-size="13" fill="#476377" font-weight="400" text-anchor="middle">0.65</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M709.00 52.00 L709.00 259.00"/>
+<text x="709.0" y="278" font-size="13" fill="#476377" font-weight="400" text-anchor="middle">0.81</text>
+<text x="22" y="70" font-size="15" fill="#143c56" font-weight="400" text-anchor="start">A0    三损失</text>
+<path stroke="#143c56" stroke-width="5" fill="none" d="M199.00 65.00 L386.02 65.00"/>
+<circle cx="421.55" cy="59.00" r="3" fill="#143c56"/>
+<circle cx="390.75" cy="62.00" r="3" fill="#143c56"/>
+<circle cx="387.06" cy="65.00" r="3" fill="#143c56"/>
+<circle cx="368.03" cy="68.00" r="3" fill="#143c56"/>
+<circle cx="362.70" cy="71.00" r="3" fill="#143c56"/>
+<text x="810" y="70" font-size="16" fill="#143c56" font-weight="700" text-anchor="end">0.299</text>
+<text x="22" y="100" font-size="15" fill="#143c56" font-weight="400" text-anchor="start">A1    直接结构</text>
+<path stroke="#143c56" stroke-width="5" fill="none" d="M199.00 95.00 L290.74 95.00"/>
+<circle cx="309.23" cy="89.00" r="3" fill="#143c56"/>
+<circle cx="285.75" cy="92.00" r="3" fill="#143c56"/>
+<circle cx="288.94" cy="95.00" r="3" fill="#143c56"/>
+<circle cx="291.76" cy="98.00" r="3" fill="#143c56"/>
+<circle cx="278.03" cy="101.00" r="3" fill="#143c56"/>
+<text x="810" y="100" font-size="16" fill="#143c56" font-weight="700" text-anchor="end">0.146</text>
+<text x="22" y="130" font-size="15" fill="#143c56" font-weight="400" text-anchor="start">A2    答案内化</text>
+<path stroke="#143c56" stroke-width="5" fill="none" d="M199.00 125.00 L285.52 125.00"/>
+<circle cx="306.15" cy="119.00" r="3" fill="#143c56"/>
+<circle cx="284.49" cy="122.00" r="3" fill="#143c56"/>
+<circle cx="261.65" cy="125.00" r="3" fill="#143c56"/>
+<circle cx="275.51" cy="128.00" r="3" fill="#143c56"/>
+<circle cx="299.83" cy="131.00" r="3" fill="#143c56"/>
+<text x="810" y="130" font-size="16" fill="#143c56" font-weight="700" text-anchor="end">0.138</text>
+<text x="22" y="160" font-size="15" fill="#006d6d" font-weight="700" text-anchor="start">A3    结构与相容运算</text>
+<path stroke="#006d6d" stroke-width="5" fill="none" d="M199.00 155.00 L288.97 155.00"/>
+<circle cx="307.75" cy="149.00" r="3" fill="#006d6d"/>
+<circle cx="282.92" cy="152.00" r="3" fill="#006d6d"/>
+<circle cx="287.66" cy="155.00" r="3" fill="#006d6d"/>
+<circle cx="291.19" cy="158.00" r="3" fill="#006d6d"/>
+<circle cx="275.32" cy="161.00" r="3" fill="#006d6d"/>
+<text x="810" y="160" font-size="16" fill="#006d6d" font-weight="700" text-anchor="end">0.144</text>
+<text x="22" y="190" font-size="15" fill="#143c56" font-weight="400" text-anchor="start">A4    半径监督</text>
+<path stroke="#143c56" stroke-width="5" fill="none" d="M199.00 185.00 L299.27 185.00"/>
+<circle cx="294.38" cy="179.00" r="3" fill="#143c56"/>
+<circle cx="286.79" cy="182.00" r="3" fill="#143c56"/>
+<circle cx="301.18" cy="185.00" r="3" fill="#143c56"/>
+<circle cx="302.23" cy="188.00" r="3" fill="#143c56"/>
+<circle cx="311.79" cy="191.00" r="3" fill="#143c56"/>
+<text x="810" y="190" font-size="16" fill="#143c56" font-weight="700" text-anchor="end">0.160</text>
+<text x="22" y="220" font-size="15" fill="#143c56" font-weight="400" text-anchor="start">A5    无标签重建</text>
+<path stroke="#143c56" stroke-width="5" fill="none" d="M199.00 215.00 L555.28 215.00"/>
+<circle cx="671.22" cy="209.00" r="3" fill="#143c56"/>
+<circle cx="501.65" cy="212.00" r="3" fill="#143c56"/>
+<circle cx="561.96" cy="215.00" r="3" fill="#143c56"/>
+<circle cx="453.90" cy="218.00" r="3" fill="#143c56"/>
+<circle cx="587.65" cy="221.00" r="3" fill="#143c56"/>
+<text x="810" y="220" font-size="16" fill="#143c56" font-weight="700" text-anchor="end">0.569</text>
+<text x="22" y="250" font-size="15" fill="#b85225" font-weight="400" text-anchor="start">A6    错置规律</text>
+<path stroke="#b85225" stroke-width="5" fill="none" d="M199.00 245.00 L448.79 245.00"/>
+<circle cx="420.33" cy="239.00" r="3" fill="#b85225"/>
+<circle cx="436.76" cy="242.00" r="3" fill="#b85225"/>
+<circle cx="454.32" cy="245.00" r="3" fill="#b85225"/>
+<circle cx="497.50" cy="248.00" r="3" fill="#b85225"/>
+<circle cx="435.05" cy="251.00" r="3" fill="#b85225"/>
+<text x="810" y="250" font-size="16" fill="#b85225" font-weight="700" text-anchor="end">0.399</text>
+</svg>

@@ -1,0 +1,7 @@
+arch,seed,H1a,H1b,H1c,H2,H3a,H3b,H3c,H4a,H4b,H5,H6
+cnn,42,True,True,True,True,True,False,False,False,False,False,False
+cnn,43,True,True,True,True,True,False,False,False,False,False,False
+cnn,44,True,True,True,True,True,False,False,False,False,False,False
+vit,42,True,True,True,True,False,False,False,False,False,False,False
+vit,43,True,True,True,True,False,False,False,False,False,False,False
+vit,44,True,True,True,True,False,False,True,False,False,False,False

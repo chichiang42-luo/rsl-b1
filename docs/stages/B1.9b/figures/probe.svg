@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 325" width="840" height="325" font-family="Microsoft YaHei, sans-serif"><title>剥头探针配对差，负值有利</title><rect width="840" height="325" fill="#f5f9fa"/>
+<text x="23" y="28" font-size="18" fill="#143c56" font-weight="700" text-anchor="start">冻结编码器　/　配对差与 95% 区间</text>
+<text x="814" y="28" font-size="14" fill="#476377" font-weight="400" text-anchor="end">负值有利于数学组　单位 px</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M240.00 51.00 L240.00 291.00"/>
+<text x="240.0" y="313" font-size="13" fill="#476377" font-weight="400" text-anchor="middle">-0.51</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M328.40 51.00 L328.40 291.00"/>
+<text x="328.4" y="313" font-size="13" fill="#476377" font-weight="400" text-anchor="middle">-0.40</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M416.80 51.00 L416.80 291.00"/>
+<text x="416.79999999999995" y="313" font-size="13" fill="#476377" font-weight="400" text-anchor="middle">-0.29</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M505.20 51.00 L505.20 291.00"/>
+<text x="505.2" y="313" font-size="13" fill="#476377" font-weight="400" text-anchor="middle">-0.17</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M593.60 51.00 L593.60 291.00"/>
+<text x="593.5999999999999" y="313" font-size="13" fill="#476377" font-weight="400" text-anchor="middle">-0.06</text>
+<path stroke="#d5e2e5" stroke-width="1" fill="none" d="M682.00 51.00 L682.00 291.00"/>
+<text x="682.0" y="313" font-size="13" fill="#476377" font-weight="400" text-anchor="middle">0.05</text>
+<path stroke="#476377" stroke-width="2" fill="none" d="M644.42 48.00 L644.42 291.00"/>
+<text x="814" y="55" font-size="13" fill="#476377" font-weight="400" text-anchor="end">Holm p</text>
+<text x="23" y="74" font-size="15" fill="#143c56" font-weight="400" text-anchor="start">A1  对  A5      单值</text>
+<path stroke="#006d6d" stroke-width="2.6" fill="none" d="M374.14 69.00 L483.59 69.00"/>
+<circle cx="428.86" cy="69.00" r="5" fill="#006d6d"/>
+<text x="814" y="74" font-size="15" fill="#006d6d" font-weight="600" text-anchor="end">0.002387</text>
+<text x="23" y="104" font-size="15" fill="#143c56" font-weight="400" text-anchor="start">A1  对  A5      关系</text>
+<path stroke="#006d6d" stroke-width="2.6" fill="none" d="M240.00 99.00 L394.41 99.00"/>
+<circle cx="317.20" cy="99.00" r="5" fill="#006d6d"/>
+<text x="814" y="104" font-size="15" fill="#006d6d" font-weight="600" text-anchor="end">0.002387</text>
+<text x="23" y="134" font-size="15" fill="#143c56" font-weight="400" text-anchor="start">A1  对  A6      单值</text>
+<path stroke="#b85225" stroke-width="2.6" fill="none" d="M638.36 129.00 L673.95 129.00"/>
+<circle cx="656.15" cy="129.00" r="5" fill="#b85225"/>
+<text x="814" y="134" font-size="15" fill="#b85225" font-weight="600" text-anchor="end">0.4255</text>
+<text x="23" y="164" font-size="15" fill="#143c56" font-weight="400" text-anchor="start">A1  对  A6      关系</text>
+<path stroke="#b85225" stroke-width="2.6" fill="none" d="M625.07 159.00 L682.00 159.00"/>
+<circle cx="653.54" cy="159.00" r="5" fill="#b85225"/>
+<text x="814" y="164" font-size="15" fill="#b85225" font-weight="600" text-anchor="end">0.4255</text>
+<text x="23" y="194" font-size="15" fill="#143c56" font-weight="400" text-anchor="start">A2  对  A5      单值</text>
+<path stroke="#006d6d" stroke-width="2.6" fill="none" d="M364.40 189.00 L487.97 189.00"/>
+<circle cx="426.19" cy="189.00" r="5" fill="#006d6d"/>
+<text x="814" y="194" font-size="15" fill="#006d6d" font-weight="600" text-anchor="end">0.003031</text>
+<text x="23" y="224" font-size="15" fill="#143c56" font-weight="400" text-anchor="start">A2  对  A5      关系</text>
+<path stroke="#006d6d" stroke-width="2.6" fill="none" d="M243.25 219.00 L398.77 219.00"/>
+<circle cx="321.01" cy="219.00" r="5" fill="#006d6d"/>
+<text x="814" y="224" font-size="15" fill="#006d6d" font-weight="600" text-anchor="end">0.002387</text>
+<text x="23" y="254" font-size="15" fill="#143c56" font-weight="400" text-anchor="start">A2  对  A6      单值</text>
+<path stroke="#b85225" stroke-width="2.6" fill="none" d="M638.51 249.00 L668.44 249.00"/>
+<circle cx="653.48" cy="249.00" r="5" fill="#b85225"/>
+<text x="814" y="254" font-size="15" fill="#b85225" font-weight="600" text-anchor="end">0.4255</text>
+<text x="23" y="284" font-size="15" fill="#143c56" font-weight="400" text-anchor="start">A2  对  A6      关系</text>
+<path stroke="#b85225" stroke-width="2.6" fill="none" d="M640.06 279.00 L674.63 279.00"/>
+<circle cx="657.34" cy="279.00" r="5" fill="#b85225"/>
+<text x="814" y="284" font-size="15" fill="#b85225" font-weight="600" text-anchor="end">0.4255</text>
+</svg>

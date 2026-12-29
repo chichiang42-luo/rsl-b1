@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-16T16:46:20.491169+08:00",
+  "sha256": {
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\gap_cnn_42_42_Geo.pt": "fefedc2e9cd996d64c5d6d6cf5a2726e4d15064bd537220eb3ddf77a7d2e8200",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\gap_vit_42_42_Geo.pt": "d1ae8367f5e6be555d826c7f20368dbd7bbb23e67a74dc1e56da74d86ccba9cf",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\id_cnn_42_42_DefaultGeo.pt": "ac16161d7da2bb64ec23896e99444117d8d5d5e06d59cf6ee2a28d2231131c32",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\id_cnn_42_42_Geo.pt": "7c6b0e944c67beaba59b9e531fd98816f83ed8911ec491683392751b6001d974",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\id_vit_42_42_DefaultGeo.pt": "16f7d061cf7045d796520e071e41137fc361fa96dbcec74df53a98b8a0e78a49",
+    "outputs\\rsl_v02\\stage_b1_1\\checkpoints\\id_vit_42_42_Geo.pt": "c688203c1196d75b13e9dc4863a8aa3406cc7dfaae4e89cbdbdcd42e2ca76e88",
+    "outputs\\rsl_v02\\stage_b1_1\\configs\\phase5.csv": "a728bd6bc9a41668cf9b9101e167817bafab8307f2a7d807b6698c934fd465e1"
+  }
+}

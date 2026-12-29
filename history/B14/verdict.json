@@ -1,0 +1,11 @@
+{
+  "result": "PARTIAL",
+  "stage_B2": false,
+  "full_runs": 114,
+  "pilot": 10,
+  "worker_s": 4077.2711333998013,
+  "prep_s": 88.91082959924825,
+  "scored": 599,
+  "strata": 7390,
+  "compositions": 2710
+}

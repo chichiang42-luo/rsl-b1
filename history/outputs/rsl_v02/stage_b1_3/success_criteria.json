@@ -1,0 +1,11 @@
+{
+  "G0": "Require historical and new split hashes, FFT max <1e-9, exact analytical equivalent error <1e-9 vs continuous target, matched <=.01, constant flagged, numerical checks & resume, isolated.",
+  "G1": "Conditional proof and explicit finite counterexamples; profile evidence supportive if ratio validation minimizers within .125 of one on both disjoint fits for Sparse5 and Dense32.",
+  "G2": "For each of six ID fresh Scale a runs 6400 <=.30 px and strictly improves over 400. Separately exact B1.2 ID42 replay.",
+  "G3": "Fresh 6400 a vs PositiveFree a same F parameter count, lower RMSE by >=10% on each pair and MRR no lower. Also report original Free.",
+  "G4": "Judge u+ and native a+ separately. Each fresh run <=.30 px, MRR>=.80, noncollapsed train variance >1e-6, each relation replacement worsens >=10%, positive output invalid <=1% if constrained. W separately same rule.",
+  "G5": "Pareto descriptive. Simple feasible if G4 native and shift <=.30 on each pair, no relation weights and deployed head <=2100 weights incl bias.",
+  "G6": "Scale a each pair <=.30 and MRR>=.80 on ID shift, subset fresh, both gap-only tests, full and downstream gap mixed C-only/D-only/cross plus deep <=.45. Max subset drift vs Uniform <=.15. Report fixed equivalence separately <= ACLength+.02 on ID fresh. Stress external scope.",
+  "G7": "All six meet G2 G3 G4 native G6. Descriptive sample SD and paired mean, dz. No significance.",
+  "G8": "PASS G0-G7 (G4 native). PARTIAL if G0 and at least one of G2, G3, G4 native fully replicated or >=3 native passes. FAIL otherwise; incomplete/invalid INCONCLUSIVE. Per gate partial if some pairs pass. No B2."
+}

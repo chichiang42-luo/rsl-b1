@@ -1,0 +1,13 @@
+ds,split,n,gap,max_error,border_max
+circles_v1,train,10000,3173.0,0.0,0.0
+circles_v1,val,1000,290.0,0.0,0.0
+circles_v1,test,1000,348.0,,
+circles_radius_holdout,train,10000,0.0,0.0,0.0
+circles_radius_holdout,val,1000,0.0,0.0,0.0
+circles_radius_holdout,test,1000,1000.0,,
+circles_v2_position,train,10000,,,
+circles_v2_position,val,1000,,,
+circles_v2_position,test,1000,,,
+circles_v3_position_radius,train,10000,,,
+circles_v3_position_radius,val,1000,,,
+circles_v3_position_radius,test,1000,,,

@@ -1,0 +1,12 @@
+{
+  "G0": "past and new hashes, no overlap, correct frozen weights, mathematical controls and scale check, direct FFT diff <1e-9, train-only normalization, replay.",
+  "G1": "ID fresh corr normalized RMSE <=.2 all six; report vs frozen AE and StatPC fitted quadratic readouts separately; not required to beat them for learnability.",
+  "info": "nonlinear u,q R2 >=.80; train u and q variance >1e-6 (q from test); replacing q by zero, random, shuffle each increases RMSE >=10%.",
+  "G2": "fresh additive info, >=10% lower transfer RMSE and normalized mismatch vs per-metric best registered benchmark, MRR strictly higher. Floor override when best transfer <=.02: transfer <=.02, normalized <=.005, MRR >=.99.",
+  "G3": "True fresh additive info, transfer >=10% lower than each Preserve, AE, Shuffled and StatPC, MRR no worse than any. Same architecture and steps for matched controls; B1.1 historical AE 1600 additional. Matched 400 Preserve has same h and G, unused F. Only applies to True.",
+  "G4": "Repeat G2 on shift ID and fresh for all four fixed-encoder subsets seed42. Additionally max absolute transfer change vs Uniform <=.15 px across subsets and RMS aligned-curve difference <=.20 px. No full pass from uniform alone.",
+  "G5": "Repeat G2 on independent gap. Mixed fresh start_only and end_only normalized <=.25 and transfer <=1.5x ID+.05. Report G separately.",
+  "G6": "All six pass G2 and G5. Paired effect in px, descriptive sample sd, no significance claim.",
+  "G7": "Separate U0,U1,explicit I4,G,W. G/W assessed on info and <=.30 px transfer and >=.80 MRR on fresh, shift, gap; not autonomous. U0 compare excluding itself. U1 requires G1/2/3/4/5/6; explicit and U0 G2/4/5/6, explicit additionally G1. No attribution from I4 alone.",
+  "G8": "PASS all primary True gates. PARTIAL valid G0 and replicated G1 for True or Scale or G2 without full success. FAIL if none despite complete protocol. INCONCLUSIVE invalid or incomplete. Never auto B2."
+}

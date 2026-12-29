@@ -1,0 +1,10 @@
+gate,name,cnn_pass,vit_pass,total_pass,total,rule,result
+H1,数学规律自校正性 (H1a缺口 & H1b视觉 & H1c错律识别),3,3,6,6,"6/6: gap&4vis<=0.30, AUC>=0.95",PASS
+H2,修正稳定性与收敛性 (GN5优于GD_raw且贴近全局EI),3,3,6,6,"6/6: GN5<GD_raw, wrong<=5%, |GN5-EI|<=0.02",PASS
+H3a,纯前向知识内化 (SC-Learned gap_left<=0.30/0.80 & 降>=50%),3,0,3,6,3/3 in cnn or vit,PASS
+H3b,全网络内化超越仅改头 (SC-Learned <= 0.8*SC-HeadOnly),0,0,0,6,3/3 in cnn or vit,FAIL
+H3c,独立视觉编码器表征改善 (重训线性读出降>=30%),0,1,1,6,3/3 in cnn or vit,PARTIAL
+H4a,"严格未见半径区间外推 (gap_right [15,18] 纯前向<=0.30/0.80)",0,0,0,6,3/3 in cnn or vit,FAIL
+H4b,"严格未见视觉条件外推 (fg&contrast<=0.30 & 降>=50%, 兼顾disk/bg/pos)",0,0,0,6,3/3 in cnn or vit,FAIL
+H5,视觉信息完整性与不变性共存 (Vis-SC-Marg R2>=0.85 & 漂移降>=50%),0,0,0,6,3/3 in cnn or vit,FAIL
+H6,表征与规律双向协同演化 (Alt-CoEvo规律降>=20%且前向改善),0,0,0,6,3/3 in cnn or vit,FAIL
